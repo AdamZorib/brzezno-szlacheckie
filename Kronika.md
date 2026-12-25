@@ -90,6 +90,12 @@ W 1753 roku Brzeźno miało 230 mieszkańców. [8](https://polona.pl/preview/6
 
 W 1789 roku było tu 35 [dymów](https://adamzorib.github.io/czarne/slownik.html#dym) i trzy jeziora. Pruski geograf nie był pewny nazwy, więc podał trzy: „Briesen oder Breisen oder Brzeznow”. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Są tam dwie wiejskie szkoły w Briesen, jedna pod drugą. Przy drugiej ktoś dopisał w nawiasie „Brzeznow”. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) To najpewniej Brzeźno Szlacheckie, a pierwsza to Brzeźno koło Chojnic. W ten sposób polska nazwa trafiła do niemieckiej książki.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ## 1860–1914 · „Eldorado”
 
 W 1753 roku wieś miała 230 mieszkańców, w 1871 roku 1191. [8](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Zrobiło się ciasno.
@@ -375,6 +381,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1772** — 21 części, 34 włóki, 110 osób. [10](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=139)
 
 **1789** — 35 dymów. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165)
+
+**1823** — Szkoła w „Briesen (Brzeznow)” zamawia kronikę wydaną w Królewcu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **1860** — Skarga do sejmu w Berlinie. [12](https://www.digitale-sammlungen.de/de/view/bsb10517989?page=551)
 
@@ -878,6 +886,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177) · DE  
    S. 9 (obraz 177): podziękowanie dla naczelnika okręgu Hoffmanna z „Adl. Briesen”, upał i poziomki 7 czerwca. S. 6 (obraz 174): ziemia i pszczoły w powiecie. — Odczyt ze skanu · XII 2026
+
+86. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII: „Die Dorfschule zu […] Briesen (Brzeznow)”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
