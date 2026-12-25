@@ -166,6 +166,10 @@ W styczniu 1902 roku gazeta podała wyrok sądu w Chojnicach. Obaj gospodarze
 
 W 1902 roku listonosz Felix Cipkowski dostał 25 marek nagrody. Uratował dwoje dzieci od utonięcia. [26](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr162) 7 stycznia 1903 roku robotnik Josef Klonczinski uratował z jeziora innego robotnika. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185)
 
+### Garncarz zdaje egzamin
+
+W listopadzie 1906 roku gazeta podała, kto zdał w Gdańsku państwowy egzamin na dezynfektora. Taki człowiek odkażał mieszkania po chorobach zakaźnych. Na liście jest garncarz Rud. Wiener z Brzeźna Szlacheckiego. Są też chałupnik Herman Bork i nocny stróż Ignatz Wisla, ale przy nich stoi samo „Briesen”. Tak nazywano również Brzeźno koło Człuchowa i miasto Wąbrzeźno, więc nie wiemy, czy i oni byli stąd. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
+
 ### Tysiąc sześćdziesięciu ośmiu czy czterdziestu trzech?
 
 Na początku lat dziewięćdziesiątych XIX wieku Stefan Ramułt policzył w Brzeźnie 1068 Kaszubów, 350 Niemców i 18 Żydów. [19](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1910 roku spis podał inaczej: język polski 953 osoby, niemiecki 364, a kaszubski tylko 43. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ludzie byli w większości ci sami. Pytanie było inne.
@@ -409,6 +413,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1902** — Wyrok za dół zostawiony przy drodze. [87](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0)
 
 **7 I 1903** — Josef Klonczinski ratuje robotnika z jeziora. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185)
+
+**XI 1906** — Gazeta podaje, że garncarz Wiener zdał egzamin na dezynfektora. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
 
 **1908** — Odnowienie kościoła. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
 
@@ -902,6 +908,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Thorner Zeitung, 11 I 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0) · DE  
    Wyrok sądu w Chojnicach za dół zostawiony przy drodze. — Odczyt ze skanu · XII 2026
+
+88. [Thorner Zeitung, 20 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1) · DE  
+   Lista dziesięciu osób, które zdały w Gdańsku egzamin na dezynfektora. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
