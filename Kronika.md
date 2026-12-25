@@ -120,6 +120,8 @@ Na początku 1876 roku mieszkańcy znów napisali do Berlina. Prosili, żeby [P
 
 Przełożony gminy Johann von Löwe-Kiedrowski podał w spisie z 1882 roku, że ma o kilka sztuk bydła mniej niż naprawdę. Gazeta pisała, że chciał zaoszczędzić parę groszy. W czerwcu 1885 roku sąd skazał go na dwa lata ciężkiego więzienia. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331494/page/n1/mode/1up) W październiku gazeta zapowiedziała, że sąd zajmie się nią jeszcze raz. [17](https://archive.org/details/pbc.gda.pl.X_669_2_1885_nr243_122601) Jak się skończyła, nie wiemy.
 
+W spisach szkoły w Chojnicach jest jeszcze inny Loewe-Kiedrowski z Brzeźna Szlacheckiego: Leo, syn tutejszego gospodarza. Urodził się 9 kwietnia 1867 roku, zdał maturę na Wielkanoc 1891 roku i wybrał teologię. [84](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) Czy był synem Johanna, nie wiemy.
+
 ### Potrzebny jest lekarz
 
 W 1891 roku przeniósł się tu z Berlina lekarz Polenz. [20](https://www.digitale-sammlungen.de/de/view/bsb11460744?page=1110) Trzy lata później już nie żył. [34](https://www.digitale-sammlungen.de/de/view/bsb11463941?page=454) W sierpniu 1897 roku „Pielgrzym” napisał, że w Brzeźnie „potrzebny jest lekarz”. Najbliżsi byli w Bytowie i Miastku, trzy [mile](https://adamzorib.github.io/czarne/slownik.html#mila) drogi. Najlepszy byłby Polak, bo „okolica jest czysto polska”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
@@ -860,6 +862,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Program opieki nad zabytkami powiatu bytowskiego na lata 2023–2026](https://powiatbytowski.pl/files/file_add/download/236_program-opieki-nad-zabytkami-2023-2026.pdf) · PL  
    Wykaz zabytków gminy Lipnica: chałupy, stodoły, piwnice, młyny, kościoły i cmentarze. — Sprawdzono ze źródłem · XII 2026
+
+84. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1891](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) · DE  
+   S. 38: maturzyści, jesień 1890 i Wielkanoc 1891. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
