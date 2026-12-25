@@ -122,6 +122,12 @@ Przełożony gminy Johann von Löwe-Kiedrowski podał w spisie z 1882 roku, �
 
 W spisach szkoły w Chojnicach jest jeszcze inny Loewe-Kiedrowski z Brzeźna Szlacheckiego: Leo, syn tutejszego gospodarza. Urodził się 9 kwietnia 1867 roku, zdał maturę na Wielkanoc 1891 roku i wybrał teologię. [84](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) Czy był synem Johanna, nie wiemy.
 
+### Poziomki w czerwcu
+
+W 1889 roku po powiecie wędrował Richard Schultz, kandydat na nauczyciela. Spisywał rośliny dla towarzystwa botanicznego z Królewca. W Brzeźnie Szlacheckim gościł go Hoffmann, naczelnik okręgu. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
+
+Maj i czerwiec były upalne. Rośliny wyprzedzały kalendarz o miesiąc, a nawet o sześć tygodni. Już 7 czerwca Schultz znalazł w powiecie dojrzałe poziomki. Część kwiatów zakwitła potem drugi raz. Pszczelarze mówili mu, że na tutejszych wrzosowiskach opłaca się trzymać tylko pszczoły z Pustaci Lüneburskiej. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
+
 ### Potrzebny jest lekarz
 
 W 1891 roku przeniósł się tu z Berlina lekarz Polenz. [20](https://www.digitale-sammlungen.de/de/view/bsb11460744?page=1110) Trzy lata później już nie żył. [34](https://www.digitale-sammlungen.de/de/view/bsb11463941?page=454) W sierpniu 1897 roku „Pielgrzym” napisał, że w Brzeźnie „potrzebny jest lekarz”. Najbliżsi byli w Bytowie i Miastku, trzy [mile](https://adamzorib.github.io/czarne/slownik.html#mila) drogi. Najlepszy byłby Polak, bo „okolica jest czysto polska”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
@@ -378,6 +384,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1885** — Wyrok za spis bydła. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331494/page/n1/mode/1up)
 
+**1889** — Botanik Schultz w gościnie u naczelnika Hoffmanna. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
+
 **1887** — Szkoła z trzema klasami i trzema nauczycielami. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 **17 VIII 1897** — „Potrzebny jest lekarz”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
@@ -477,6 +485,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Jan Gotfryd Bork** — ksiądz, kazał zrzucić wieżę
 
 **Johann von Löwe-Kiedrowski** — przełożony gminy, sądzony za spis bydła
+
+**Hoffmann** — naczelnik okręgu, 1889 rok
 
 **Ignaz Drążkowski** — nauczyciel, urodzony w 1821 roku
 
@@ -865,6 +875,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1891](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) · DE  
    S. 38: maturzyści, jesień 1890 i Wielkanoc 1891. — Odczyt ze skanu · XII 2026
+
+85. [R. Schultz, Bericht über die botanische Erforschung des Kreises Schlochau, w: Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg 31, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177) · DE  
+   S. 9 (obraz 177): podziękowanie dla naczelnika okręgu Hoffmanna z „Adl. Briesen”, upał i poziomki 7 czerwca. S. 6 (obraz 174): ziemia i pszczoły w powiecie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
