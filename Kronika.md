@@ -172,7 +172,7 @@ W listopadzie 1906 roku gazeta podała, kto zdał w Gdańsku państwowy egzam
 
 ### Tysiąc sześćdziesięciu ośmiu czy czterdziestu trzech?
 
-Na początku lat dziewięćdziesiątych XIX wieku Stefan Ramułt policzył w Brzeźnie 1068 Kaszubów, 350 Niemców i 18 Żydów. [19](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1910 roku spis podał inaczej: język polski 953 osoby, niemiecki 364, a kaszubski tylko 43. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ludzie byli w większości ci sami. Pytanie było inne.
+Na początku lat dziewięćdziesiątych XIX wieku Stefan Ramułt policzył w Brzeźnie 1068 Kaszubów, 350 Niemców i 18 Żydów. [19](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1910 roku spis podał inaczej: język polski 953 osoby, niemiecki 364, a kaszubski tylko 43. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ludzie byli najpewniej w większości ci sami. Ale Ramułt liczył Kaszubów, a urzędnicy pytali o język.
 
 ### Złota droga
 
