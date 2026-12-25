@@ -156,6 +156,12 @@ W 1894 roku kalendarz podawał cztery jarmarki w Brzeźnie: w kwietniu, lipc
 
 Pocztówka z gospodą Franza von Löwe-Kiedrowskiego. Ktoś dopisał piórem: „Meine Wohnung”, moje mieszkanie. Wikimedia Commons, domena publiczna. [80](https://commons.wikimedia.org/wiki/File:Adlig_Briesen.jpg)
 
+### Dół po kamieniu
+
+Dwaj gospodarze spod Steinforth, dzisiejszego Trzyńca, wykopali na swoim polu duży kamień. Został po nim dół głęboki mniej więcej na trzy metry, jakieś pół metra od drogi. Wieczorem jechali tamtędy Mausolfowie z Brzeźna. Wóz z dwoma końmi wpadł do dołu. Żona Andreasa Mausolfa dostała się pod konie i udusiła się. Konie uratowano. [87](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0)
+
+W styczniu 1902 roku gazeta podała wyrok sądu w Chojnicach. Obaj gospodarze dostali po miesiącu więzienia za nieumyślne spowodowanie śmierci. [87](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0)
+
 ### Troje uratowanych
 
 W 1902 roku listonosz Felix Cipkowski dostał 25 marek nagrody. Uratował dwoje dzieci od utonięcia. [26](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr162) 7 stycznia 1903 roku robotnik Josef Klonczinski uratował z jeziora innego robotnika. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185)
@@ -392,13 +398,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1885** — Wyrok za spis bydła. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331494/page/n1/mode/1up)
 
-**1889** — Botanik Schultz w gościnie u naczelnika Hoffmanna. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
-
 **1887** — Szkoła z trzema klasami i trzema nauczycielami. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
+
+**1889** — Botanik Schultz w gościnie u naczelnika Hoffmanna. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
 **17 VIII 1897** — „Potrzebny jest lekarz”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
 
 **4 X 1898** — Leśny strzela do gospodarza wracającego z jarmarku. [25](https://archive.org/details/jbc.bj.uj.edu.pl.0108_NDIGCZAS036476_100918154/page/n0/mode/1up)
+
+**I 1902** — Wyrok za dół zostawiony przy drodze. [87](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0)
 
 **7 I 1903** — Josef Klonczinski ratuje robotnika z jeziora. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185)
 
@@ -501,6 +509,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Polenz i Ignatz Michalski** — lekarze
 
 **Marcin Spiczak Brzeziński** — gospodarz postrzelony w drodze z jarmarku
+
+**Andreas Mausolf** — gospodarz, jego żona zginęła w wypadku
 
 **Felix Cipkowski** — listonosz, uratował dwoje dzieci
 
@@ -889,6 +899,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII: „Die Dorfschule zu […] Briesen (Brzeznow)”. — Odczyt ze skanu · XII 2026
+
+87. [Thorner Zeitung, 11 I 1902](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0) · DE  
+   Wyrok sądu w Chojnicach za dół zostawiony przy drodze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
