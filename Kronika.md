@@ -134,6 +134,12 @@ W 1889 roku po powiecie wędrował Richard Schultz, kandydat na nauczyciela. S
 
 Maj i czerwiec były upalne. Rośliny wyprzedzały kalendarz o miesiąc, a nawet o sześć tygodni. Już 7 czerwca Schultz znalazł w powiecie dojrzałe poziomki. Część kwiatów zakwitła potem drugi raz. Pszczelarze mówili mu, że na tutejszych wrzosowiskach opłaca się trzymać tylko pszczoły z Pustaci Lüneburskiej. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
+### Kot, który gryzł
+
+Jesienią 1896 roku w kilku wsiach powiatu zabito psy chore na wściekliznę. W październiku po polach Brzeźna biegał kot. Pogryzł kilka osób i psa, zanim go zabito. Weterynarz powiatowy stwierdził wściekliznę. W okolicznych wsiach zakazano puszczać psy wolno. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_245_257808/page/n4)
+
+W styczniu 1897 roku na wściekliznę zachorowała jeszcze krowa gospodarza Franza Gostomskiego. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_015_263985/page/n2) Co się stało z pogryzionymi ludźmi, nie wiemy.
+
 ### Potrzebny jest lekarz
 
 W 1891 roku przeniósł się tu z Berlina lekarz Polenz. [20](https://www.digitale-sammlungen.de/de/view/bsb11460744?page=1110) Trzy lata później już nie żył. [34](https://www.digitale-sammlungen.de/de/view/bsb11463941?page=454) W sierpniu 1897 roku „Pielgrzym” napisał, że w Brzeźnie „potrzebny jest lekarz”. Najbliżsi byli w Bytowie i Miastku, trzy [mile](https://adamzorib.github.io/czarne/slownik.html#mila) drogi. Najlepszy byłby Polak, bo „okolica jest czysto polska”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
@@ -405,6 +411,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — Szkoła z trzema klasami i trzema nauczycielami. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 **1889** — Botanik Schultz w gościnie u naczelnika Hoffmanna. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
+
+**X 1896** — Wściekły kot gryzie ludzi. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_245_257808/page/n4)
 
 **17 VIII 1897** — „Potrzebny jest lekarz”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
 
@@ -911,6 +919,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [Thorner Zeitung, 20 XI 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1) · DE  
    Lista dziesięciu osób, które zdały w Gdańsku egzamin na dezynfektora. — Odczyt ze skanu · XII 2026
+
+89. [„Der Gesellige”, Grudziądz, nr 245, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_245_257808/page/n4) · DE  
+   Wiadomość z Człuchowa z 14 października: wściekły kot w Brzeźnie Szlacheckim — Odczyt ze skanu · XII 2026
+
+90. [„Der Gesellige”, Grudziądz, nr 15, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_015_263985/page/n2) · DE  
+   Wiadomość z Człuchowa z 17 stycznia: wścieklizna u krowy Gostomskiego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
