@@ -96,7 +96,7 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
-## 1860–1914 · „Eldorado”
+## 1860–1918 · „Eldorado”
 
 W 1753 roku wieś miała 230 mieszkańców, w 1871 roku 1191. [8](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Zrobiło się ciasno.
 
@@ -193,6 +193,14 @@ Pierwsze słowa baśni po kaszubsku, zapisane znakami językoznawcy. [31](https:
 ### Ci, którzy wyjechali
 
 Rolnik Carl Stange popłynął z żoną i czterema synami do Joinville w Brazylii. Roku nie znamy. [32](https://archive.org/details/ListasDeImigrantesJoinvilleAHJ) Conrad Robert Borchardt, urodzony w Brzeźnie w 1886 roku, jako dziecko trafił do Ameryki. Skończył uniwersytet w Chicago i pracował w firmie od mozaik. [33](https://archive.org/details/whoswhoinchicago00leon_1)
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 224 wpisy z miejscem Adlig Briesen w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Adlig Priesen. To 178 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 49 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Chamier-Glischinski (bez imienia). Z 1915 roku: Paul Polzin, Leonhard Richter, Franz von Janta-Lipinski, August von Zumda Tschebiatowski, Bernhard Richter, Heinrich Burtzlaff, Felix von Pich-Lipinski, Leon Richter, Roman Wittenberg, Josef Pruski, Franz Metel, Paul Skibba. Z 1916 roku: Johann Kapischke, Paul Stanislawski, Thilo Pysall, Max Barz, Hermann von Brzczinski, Jakob Mysdchke, Martin Gründemann, Franz Mausolf, Franz Krusa, Franz Obert, Erich Kösterke. Z 1917 roku: Franz Stanislawski, Hermann Melchert, August von Gliszinski, Paul Pikarski, Johann von Lonski, Leo von Glisczinski, Johann von Brzczinski, Franz Dupczyk, Bernhard Klonschinski, Klemens von Ostrowski, August Trsecinski, Franz Klonczynski, Max Winter, August von Spitschak-Brzezinski, Alfred Kapplusch, Leo von Wricz-Rekowski. Z 1918 roku: Richard Bauschke, August Wojaczek, Joseph von Cysewski, Johann Mielkowski, Leo von Charmier, Emil Gostomski, Hermann Muhlack, Johannes Stanislanski. Z 1919 roku: Johannes Rudnick. Bernhard Richter ma słowo „tot” na dwóch listach, z lipca 1915 i z czerwca 1917 roku. To najpewniej dwóch ludzi. Johann von Lonski jest jeszcze na dwóch listach z 1918 roku, raz jako ranny, raz jako zaginiony. To pomyłka albo dwóch ludzi. [91](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+
+Franz Stanislawski był na listach pięć razy. W styczniu i w kwietniu 1915, w lipcu 1916 i w listopadzie 1917 roku był ranny. W grudniu 1917 roku podano, że nie żyje. [91](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Dziewiętnaście wpisów ma samo „Briesen”. Mogło chodzić o tę wieś albo o [Brzeźno](https://adamzorib.github.io/brzezno/), więc ich nie liczono. [91](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1939 · Cypel
 
@@ -429,6 +437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1910** — 1361 mieszkańców, 163 domy. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
 **1914** — Lorentz wydaje baśń z Brzeźna. [31](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
+
+**1914–1919** — Listy strat z wojny. Przy 49 nazwiskach słowo „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
 
 **1 XII 1918** — Wiec dwóch parafii. [53](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
@@ -762,7 +772,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Obraz 111: Adl. Briesen, jarmarki 16 kwietnia, 23 lipca, 10 września i 19 listopada. — Tekst rozpoznany maszynowo · XII 2026
 
 36. [Echo Morskie, R. 5, nr 1, 1936, opis gmin powiatu chojnickiego](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001) · PL  
-   S. 45 i 47: gmina Brzeźno Szlacheckie, 12 538 ha, 3350 mieszkańców, zarząd i rada, portret wójta Kiedrowskiego, zdjęcie radnych ze starostą Lipskim — Odczyt ze skanu · XII 2026
+   S. 45 i 47: gmina Brzeźno Szlacheckie, 12 538 ha, 3350 mieszkańców, zarząd i rada, portret wójta Kiedrowskiego, zdjęcie radnych ze starostą Lipskim — Odczyt ze skanu · XII 2026
 
 37. [Sprawozdanie Chojnickiego Wydziału Powiatowego z administracji (1926 i 1927)](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_013_213_07_HD_009_207601) · PL  
    S. 23: tyfus w Brzeźnie, zamknięta szkoła i granica; s. 42: 1224 mieszkańców i osady gminy; także szosa Brzeźno–Upiłka i spór Brzozowa i Pupkowa — Odczyt ze skanu · XII 2026
@@ -925,6 +935,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [„Der Gesellige”, Grudziądz, nr 15, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_015_263985/page/n2) · DE  
    Wiadomość z Człuchowa z 17 stycznia: wścieklizna u krowy Gostomskiego — Odczyt ze skanu · XII 2026
+
+91. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 224 wpisy z miejscem Adlig Briesen, Kreis Schlochau, 178 różnych nazwisk z imieniem, 49 ze słowem „tot”. Także z przekręconą nazwą, na przykład Adlig Priesen. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
