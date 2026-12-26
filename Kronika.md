@@ -128,17 +128,39 @@ Przełożony gminy Johann von Löwe-Kiedrowski podał w spisie z 1882 roku, �
 
 W spisach szkoły w Chojnicach jest jeszcze inny Loewe-Kiedrowski z Brzeźna Szlacheckiego: Leo, syn tutejszego gospodarza. Urodził się 9 kwietnia 1867 roku, zdał maturę na Wielkanoc 1891 roku i wybrał teologię. [84](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) Czy był synem Johanna, nie wiemy.
 
+### Pożyczka na ogiera
+
+W sierpniu 1887 roku gazeta w Toruniu napisała o pożyczce od ministra. Dostało ją towarzystwo rolnicze z okręgu Brzeźna Szlacheckiego. Za 1500 marek miało kupić ogiera, wspólnego dla wszystkich członków. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_183_152649/page/n1)
+
 ### Poziomki w czerwcu
 
 W 1889 roku po powiecie wędrował Richard Schultz, kandydat na nauczyciela. Spisywał rośliny dla towarzystwa botanicznego z Królewca. W Brzeźnie Szlacheckim gościł go Hoffmann, naczelnik okręgu. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
 Maj i czerwiec były upalne. Rośliny wyprzedzały kalendarz o miesiąc, a nawet o sześć tygodni. Już 7 czerwca Schultz znalazł w powiecie dojrzałe poziomki. Część kwiatów zakwitła potem drugi raz. Pszczelarze mówili mu, że na tutejszych wrzosowiskach opłaca się trzymać tylko pszczoły z Pustaci Lüneburskiej. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
+### Piętnaście marek
+
+22 marca 1894 roku, w rocznicę urodzin zmarłego cesarza Wilhelma I, rozdano pieniądze z trzech fundacji. Dostali je głównie dawni żołnierze. Na liście jest Mathias von Bastian-Brzczinski z Brzeźna Szlacheckiego. Dostał piętnaście marek. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_070_246757/page/n1) Czy i on był żołnierzem, gazeta nie napisała.
+
+### Pięć oddziałów w jednej klasie
+
+3 lipca 1894 roku w [Przechlewie](https://adamzorib.github.io/przechlewo/) spotkali się nauczyciele z okręgu Przechlewo. Przewodniczył inspektor szkolny Katluhn. Nauczyciel Brzezynski z Brzeźna Szlacheckiego pokazał kolegom lekcję rachunków dla szkoły, w której jest jedna klasa, a w niej pięć oddziałów naraz. W Brzeźnie klas było więcej, w 1887 roku trzy. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Siegel z [Pietrzykowa](https://adamzorib.github.io/pietrzykowo/) mówił potem, dlaczego szkoła i dom powinny trzymać się razem. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4)
+
 ### Kot, który gryzł
 
 Jesienią 1896 roku w kilku wsiach powiatu zabito psy chore na wściekliznę. W październiku po polach Brzeźna biegał kot. Pogryzł kilka osób i psa, zanim go zabito. Weterynarz powiatowy stwierdził wściekliznę. W okolicznych wsiach zakazano puszczać psy wolno. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_245_257808/page/n4)
 
 W styczniu 1897 roku na wściekliznę zachorowała jeszcze krowa gospodarza Franza Gostomskiego. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_015_263985/page/n2) Co się stało z pogryzionymi ludźmi, nie wiemy.
+
+### Jak pozbyć się długów?
+
+W lutym 1897 roku w gazecie z Grudziądza ukazało się ogłoszenie: „Jak pozbędę się długów? Praktyczny poradnik dla głęboko zadłużonych drobnych gospodarzy”. Książeczka kosztowała półtorej marki. Płaciło się znaczkami pocztowymi. Sprzedawał ją Th. Wiener z Brzeźna Szlacheckiego. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_031_264003/page/n3)
+
+![„Wie werde ich meine Schulden los?”](assets/u_dlugi1897.webp)
+
+Po polsku: jak pozbędę się długów? To początek ogłoszenia Th. Wienera. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_031_264003/page/n3)
+
+Miała piętnaście rozdziałów, a ogłoszenie wymienia wszystkie. „Jak zdobędziemy zupełnie darmowy nawóz?” „Jak zadłużony rolnik może już w osiem tygodni dorobić ponad sto marek”. „Bogata partia”. „Szczęście domowe”. Ostatni uczył, jak prawie za darmo leczyć zwykłe choroby bydła. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_031_264003/page/n3) Kto to napisał, nie wiemy. Nie wiemy też, czy Th. Wiener był rodziną garncarza Wienera, o którym piszemy niżej.
 
 ### Potrzebny jest lekarz
 
@@ -161,6 +183,14 @@ W 1894 roku kalendarz podawał cztery jarmarki w Brzeźnie: w kwietniu, lipc
 ![„Moje mieszkanie”](assets/gospoda.webp)
 
 Pocztówka z gospodą Franza von Löwe-Kiedrowskiego. Ktoś dopisał piórem: „Meine Wohnung”, moje mieszkanie. Wikimedia Commons, domena publiczna. [80](https://commons.wikimedia.org/wiki/File:Adlig_Briesen.jpg)
+
+### Wiatrak na rozbiórkę
+
+Johann Falk kupił gospodarstwo w osadzie Briesener Mühle koło Brzeźna. To najpewniej późniejszy Brzeziński Młyn. [37](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_013_213_07_HD_009_207601) Razem z gospodarstwem dostał holendra, czyli wiatrak, w którym do wiatru obraca się tylko czapa. Na początku lutego 1900 roku dał ogłoszenie. Sprzeda wiatrak tanio, na rozbiórkę, bo nie zna się na młynarstwie. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_026_260125/page/n6) Czy ktoś go kupił, nie wiemy.
+
+![„Einen Holländer”](assets/u_holender1900.webp)
+
+Po polsku: holendra, czyli wiatrak. Johann Falk sprzedaje go na rozbiórkę. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_026_260125/page/n6)
 
 ### Dół po kamieniu
 
@@ -430,15 +460,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1885** — Wyrok za spis bydła. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331494/page/n1/mode/1up)
 
+**VIII 1887** — Gazeta pisze o pożyczce na wspólnego ogiera, 1500 marek. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_183_152649/page/n1)
+
 **1887** — Szkoła z trzema klasami i trzema nauczycielami. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 **1889** — Botanik Schultz w gościnie u naczelnika Hoffmanna. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
+**3 VII 1894** — Nauczyciel z Brzeźna pokazuje kolegom lekcję rachunków. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4)
+
 **X 1896** — Wściekły kot gryzie ludzi. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_245_257808/page/n4)
+
+**6 II 1897** — Ogłoszenie: książeczka o tym, jak pozbyć się długów. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_031_264003/page/n3)
 
 **17 VIII 1897** — „Potrzebny jest lekarz”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
 
 **4 X 1898** — Leśny strzela do gospodarza wracającego z jarmarku. [25](https://archive.org/details/jbc.bj.uj.edu.pl.0108_NDIGCZAS036476_100918154/page/n0/mode/1up)
+
+**II 1900** — Johann Falk sprzedaje wiatrak na rozbiórkę. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_026_260125/page/n6)
 
 **I 1902** — Wyrok za dół zostawiony przy drodze. [87](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0)
 
@@ -962,6 +1000,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 93. [„Die Presse”, Toruń, nr 225, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_225_166381/page/n4) · DE  
    Wiadomość z Człuchowa z 21 września: wielki pożar w Brzeźnie — Odczyt ze skanu · XII 2026
+
+94. [„Thorner Presse”, Toruń, nr 183, sierpień 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_183_152649/page/n1) · DE  
+   Wiadomość z Człuchowa z 4 sierpnia: 1500 marek pożyczki na ogiera dla towarzystwa rolniczego z Brzeźna Szlacheckiego — Odczyt ze skanu · XII 2026
+
+95. [„Der Gesellige”, Grudziądz, nr 70, 25 III 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_070_246757/page/n1) · DE  
+   Lista ludzi, którzy 22 marca 1894 roku dostali pieniądze z trzech fundacji — Odczyt ze skanu · XII 2026
+
+96. [„Der Gesellige”, Grudziądz, nr 155, 6 VII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4) · DE  
+   Konferencja nauczycieli w Przechlewie 3 lipca 1894 roku — Odczyt ze skanu · XII 2026
+
+97. [„Der Gesellige”, Grudziądz, nr 31, 6 II 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_031_264003/page/n3) · DE  
+   Ogłoszenie książeczki „Wie werde ich meine Schulden los?” — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, Grudziądz, nr 26, 1 II 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_026_260125/page/n6) · DE  
+   Ogłoszenie Johanna Falka: wiatrak na rozbiórkę — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
