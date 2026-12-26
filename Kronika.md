@@ -2,9 +2,15 @@
 
 Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
 
-## 1374–1659 · „Trzymając się pióra”
+## 1338–1659 · „Trzymając się pióra”
 
-Krzyżacy dali tę wieś dwóm ludziom. Trzysta lat później dzieliło ją już kilkanaście rodzin. Żeby żyć w zgodzie o płoty i dęby, spisały umowę. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+W 1374 roku Krzyżacy dali tę wieś dwóm ludziom. Trzysta lat później dzieliło ją już kilkanaście rodzin. Żeby żyć w zgodzie o płoty i dęby, spisały umowę. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+
+### Dwadzieścia pięć włók dla Jakuba
+
+Najstarsza znana nam wiadomość o wsi ma datę 29 czerwca 1338 roku. Wielki mistrz Dietrich von Altenburg nagrodził „wiernego” Jakuba za służbę. Dał mu 25 włók w dobrach „Brysen”, czyli około 420 hektarów. Jakub i jego potomkowie mieli za to stawać na wezwanie w pancerzu i pomagać przy budowie i naprawie zamków. Co roku oddawali dwie miary żyta od każdego pługa, funt wosku i drobną monetę. Dokument znamy z krzyżackiej księgi odpisów. [123](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n9/mode/1up)
+
+Ksiądz Paul Panske ogłosił go w 1934 roku. Wsi o podobnej nazwie było więcej, ale on prawie nie miał wątpliwości, że chodzi o Brzeźno Szlacheckie. W 1374 roku włók było już 84. Najpewniej wykarczowano tymczasem więcej ziemi. Możliwe też, że w 1338 roku rozdano tylko część dóbr. Czy Jakub był krewnym kogoś z obdarowanych w 1374 roku, nie wiadomo. [123](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n9/mode/1up)
 
 ### Siano dla koni komtura
 
@@ -488,6 +494,8 @@ O marcu 1945 roku nie znaleźliśmy żadnej relacji ze wsi. Nie wiemy też, co
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
+**29 VI 1338** — 25 włók w „Brysen” dla Jakuba. [123](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n9/mode/1up)
+
 **11 V 1374** — 84 włóki dla Jacoscha i Jacoba Rutkego. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1570** — Wieś z kościołem, głównie Prądzieńscy. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n256/mode/1up)
@@ -642,6 +650,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Imiona i nazwiska
 
+**Jakub** — dostał 25 włók w 1338 roku
+
 **Jacosch i Jacob Rutke** — sędzia ziemski i jego wspólnik, dostali wieś w 1374 roku
 
 **Maciej Prądzieński** — pogorzelec, 1570 rok
@@ -790,7 +800,7 @@ Na małym jeziorze Gwiazda pierwsi właściciele mogli łowić ryby „do swojeg
 
 ## Adlig Briesen, Kreis Schlochau
 
-Brzeźno Szlacheckie hieß Adlig Briesen, auch Polnisch Briesen. Am 11. Mai 1374 verlieh Hochmeister Winrich von Kniprode dem Landrichter Jacosch und Jacob Rutke 84 Hufen „zcur Bryse“. Für die Pferde des Komturs mussten sie Heu liefern, wenn er dort jagte. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 saßen hier vor allem Prondzinskis, 1659 trugen neun von vierzehn Unterzeichnern des Dorfvertrags den Namen Brzezinski. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n256/mode/1up) [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Die Holzkirche wurde 1716 nach dem Vorbild von Flötenstein bestellt. [4](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+Brzeźno Szlacheckie hieß Adlig Briesen, auch Polnisch Briesen. Schon am 29. Juni 1338 bekam ein Jakob 25 Hufen in „Brysen“, sehr wahrscheinlich hier. [123](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n9/mode/1up) Am 11. Mai 1374 verlieh Hochmeister Winrich von Kniprode dem Landrichter Jacosch und Jacob Rutke 84 Hufen „zcur Bryse“. Für die Pferde des Komturs mussten sie Heu liefern, wenn er dort jagte. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 saßen hier vor allem Prondzinskis, 1659 trugen neun von vierzehn Unterzeichnern des Dorfvertrags den Namen Brzezinski. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n256/mode/1up) [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Die Holzkirche wurde 1716 nach dem Vorbild von Flötenstein bestellt. [4](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
 1860 beschwerten sich einige 40 Grundbesitzer beim Abgeordnetenhaus in Berlin über 48 Nachbarn. Diese hatten 112 Einliegerfamilien aufgenommen, die in Briesen ihr „Eldorado“ fänden. [12](https://www.digitale-sammlungen.de/de/view/bsb10517989?page=551) Nach dem Ersten Weltkrieg kam das Dorf an Polen. Deutsche nannten die Gegend „Briesener Zipfel“. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
 
@@ -1167,6 +1177,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [„Die Presse”, Toruń, nr 62, 14 III 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n5) · DE  
    Pochwała prezesa rejencji dla Josefa Klonczinskiego za uratowanie Augusta v. Brzezinskiego — Odczyt ze skanu · XII 2026
+
+123. [P. Panske, artykuł o najstarszych przywilejach ziemi człuchowskiej, Altpreussische Forschungen 11, 1934, z. 1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n9/mode/1up) · ŁAC  
+   S. 2–3 (obrazy n9 i n10): nadanie 25 włók w dobrach „Brysen” dla Jakuba, 29 VI 1338, z krzyżackiej księgi odpisów (Ordensfoliant 105, k. 230), i uwagi Panskego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
