@@ -96,6 +96,10 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Nauczyciel Gollnick
+
+23 grudnia 1843 roku stałą posadę nauczyciela w Brzeźnie dostał Carl Gollnick. Był katolikiem. [121](https://archive.org/details/bub_gb_ScoDAAAAcAAJ/page/n119/mode/1up) Skąd przyszedł i jak długo uczył, nie wiemy.
+
 ## 1860–1918 · „Eldorado”
 
 W 1753 roku wieś miała 230 mieszkańców, w 1871 roku 1191. [8](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Zrobiło się ciasno.
@@ -208,7 +212,11 @@ W styczniu 1902 roku gazeta podała wyrok sądu w Chojnicach. Obaj gospodarze
 
 ### Troje uratowanych
 
-W 1902 roku listonosz Felix Cipkowski dostał 25 marek nagrody. Uratował dwoje dzieci od utonięcia. [26](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr162) 7 stycznia 1903 roku robotnik Josef Klonczinski uratował z jeziora innego robotnika. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185)
+W 1902 roku listonosz Felix Cipkowski dostał 25 marek nagrody. Uratował dwoje dzieci od utonięcia. [26](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr162) 7 stycznia 1903 roku robotnik Josef Klonczinski uratował z jeziora innego robotnika. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185) Był to August von Brzezinski. Jezioro gazeta nazwała Camenzsee. [122](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n5)
+
+![Pochwała za odwagę](assets/u_jezioro1903.webp)
+
+Urząd chwali robotnika, który uratował tonącego. „Adl. Briesen” to Brzeźno Szlacheckie. [122](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n5)
 
 ### Noże na zabawie
 
@@ -501,6 +509,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1789** — 35 dymów. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165)
 
 **1823** — Szkoła w „Briesen (Brzeznow)” zamawia kronikę wydaną w Królewcu. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
+
+**23 XII 1843** — Carl Gollnick zostaje nauczycielem na stałe. [121](https://archive.org/details/bub_gb_ScoDAAAAcAAJ/page/n119/mode/1up)
 
 **1860** — Skarga do sejmu w Berlinie. [12](https://www.digitale-sammlungen.de/de/view/bsb10517989?page=551)
 
@@ -1151,6 +1161,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Głos Dziennik Pomorza, 2 XI 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69196) · PL  
    S. 5: „Stuletnia kapliczka w Brzeźnie Szlacheckim w remoncie”. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Amtsblatt der Regierung zu Marienwerder, 1844, s. 54](https://archive.org/details/bub_gb_ScoDAAAAcAAJ/page/n119/mode/1up) · DE  
+   lista nauczycieli z końca 1843 roku, pozycja 27 — Odczyt ze skanu · XII 2026
+
+122. [„Die Presse”, Toruń, nr 62, 14 III 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n5) · DE  
+   Pochwała prezesa rejencji dla Josefa Klonczinskiego za uratowanie Augusta v. Brzezinskiego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
