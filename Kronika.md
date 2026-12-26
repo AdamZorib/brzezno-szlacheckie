@@ -96,6 +96,12 @@ W 1753 roku Brzeźno miało 230 mieszkańców. [8](https://polona.pl/preview/6
 
 W 1789 roku było tu 35 [dymów](https://adamzorib.github.io/czarne/slownik.html#dym) i trzy jeziora. Pruski geograf nie był pewny nazwy, więc podał trzy: „Briesen oder Breisen oder Brzeznow”. [11](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=165)
 
+### Siedem wozów
+
+W styczniu 1813 roku wojsko Napoleona cofało się z Rosji. Francuski oficer Auguste de Sayve szukał wozów na bagaże swojego pułku. Zebrał siedem, w dwóch wsiach. Nazwał je „Lanken” i „Brissen”. [124](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3)
+
+„Brissen” to może Brzeźno Szlacheckie, a „Lanken” pobliskie [Łąkie](https://adamzorib.github.io/lakie/), po niemiecku Lonken. Pewności nie ma, bo Lanken to też niemiecka nazwa [Łękini](https://adamzorib.github.io/lekinia/#wozy1813). Wracał przez Koczałę i tam omal nie wpadł w ręce Kozaków. Opisuje to [kronika Koczały](https://adamzorib.github.io/koczala/#kozacy). [124](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3)
+
 ### Książka z Królewca
 
 W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Są tam dwie wiejskie szkoły w Briesen, jedna pod drugą. Przy drugiej ktoś dopisał w nawiasie „Brzeznow”. [86](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) To najpewniej Brzeźno Szlacheckie, a pierwsza to Brzeźno koło Chojnic. W ten sposób polska nazwa trafiła do niemieckiej książki.
@@ -147,6 +153,12 @@ W sierpniu 1887 roku gazeta w Toruniu napisała o pożyczce od ministra. Dos
 W 1889 roku po powiecie wędrował Richard Schultz, kandydat na nauczyciela. Spisywał rośliny dla towarzystwa botanicznego z Królewca. W Brzeźnie Szlacheckim gościł go Hoffmann, naczelnik okręgu. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
 
 Maj i czerwiec były upalne. Rośliny wyprzedzały kalendarz o miesiąc, a nawet o sześć tygodni. Już 7 czerwca Schultz znalazł w powiecie dojrzałe poziomki. Część kwiatów zakwitła potem drugi raz. Pszczelarze mówili mu, że na tutejszych wrzosowiskach opłaca się trzymać tylko pszczoły z Pustaci Lüneburskiej. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
+
+### Sami więźniowie
+
+W lipcu 1890 roku gazeta z Grudziądza opisała niezwykłą rozprawę. Wszyscy świadkowie byli więźniami i przyszli do sądu w kajdanach. Oskarżony też siedział. Był to gospodarz Mathias von Bastian-Brzczinski z Brzeźna. Odbywał karę roku i trzech miesięcy za namawianie do fałszywej przysięgi. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_176_232219/page/n4)
+
+23 czerwca przy obieraniu kartofli pobił się z innym więźniem. Tamten dostał nożem w szyję. Brzczinski mówił, że to on został napadnięty. Trzymał nóż i chciał tylko zdjąć okulary. Świadkowie zeznali, że ranny lubił się bić. Sąd uniewinnił Brzczinskiego. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_176_232219/page/n4) Człowiek o takim samym imieniu i nazwisku dostał cztery lata później piętnaście marek z fundacji. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_070_246757/page/n1) Czy to ten sam, nie wiemy.
 
 ### Piętnaście marek
 
@@ -201,6 +213,8 @@ W 1894 roku kalendarz podawał cztery jarmarki w Brzeźnie: w kwietniu, lipc
 ![„Moje mieszkanie”](assets/gospoda.webp)
 
 Pocztówka z gospodą Franza von Löwe-Kiedrowskiego. Ktoś dopisał piórem: „Meine Wohnung”, moje mieszkanie. Wikimedia Commons, domena publiczna. [80](https://commons.wikimedia.org/wiki/File:Adlig_Briesen.jpg)
+
+W 1900 roku jeden z jarmarków się nie odbył. W listopadzie gazeta zapowiedziała nowy termin: 20 grudnia. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_267_260959/page/n1)
 
 ### Wiatrak na rozbiórkę
 
@@ -360,7 +374,7 @@ W tym samym roku baron Tadeusz Lerchenfeld z [Żychc](https://adamzorib.github.
 
 ### „Zupełnie zła”
 
-W 1936 roku gmina Brzeźno miała 3350 mieszkańców, pięć szkół i trzy straże ogniowe. Ziemia w czterech piątych była „zupełnie zła”. Wielu gospodarzy trzymało owce. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
+W 1936 roku gmina Brzeźno miała 3350 mieszkańców, pięć szkół i trzy straże ogniowe. Ziemia w czterech piątych była „zupełnie zła”. Wielu gospodarzy trzymało owce. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001) Drewniany kościół z XVIII wieku odnowiono w 1908 roku. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
 
 ![Radni i goście](assets/radni-1936.webp)
 
@@ -533,6 +547,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — Szkoła z trzema klasami i trzema nauczycielami. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
 **1889** — Botanik Schultz w gościnie u naczelnika Hoffmanna. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
+
+**VII 1890** — Sąd w Grudziądzu uniewinnia Mathiasa von Bastian-Brzczinskiego z Brzeźna. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_176_232219/page/n4)
 
 **3 VII 1894** — Nauczyciel z Brzeźna pokazuje kolegom lekcję rachunków. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4)
 
@@ -1180,6 +1196,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [P. Panske, artykuł o najstarszych przywilejach ziemi człuchowskiej, Altpreussische Forschungen 11, 1934, z. 1](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10102_300.167990010/page/n9/mode/1up) · ŁAC  
    S. 2–3 (obrazy n9 i n10): nadanie 25 włók w dobrach „Brysen” dla Jakuba, 29 VI 1338, z krzyżackiej księgi odpisów (Ordensfoliant 105, k. 230), i uwagi Panskego. — Odczyt ze skanu · XII 2026
+
+124. [A. de Sayve, Souvenirs de Pologne et scènes militaires de la campagne de 1812, wyd. 2, Paryż 1834](https://polona.pl/preview/b4a34320-81d3-4365-b618-5316b113e4c3) · FR  
+   S. 434–435 (obrazy 450–451): siedem wozów zebranych w dwóch wsiach, „Lanken et Brissen”. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Der Gesellige, Grudziądz, nr 176 z 31 VII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_176_232219/page/n4) · DE  
+   Sprawozdanie z sądu w Grudziądzu: bójka w więzieniu, oskarżony Mathias v. Bastian-Brzczinski z Adl. Briesen, uniewinniony. — Odczyt ze skanu · XII 2026
+
+126. [Der Gesellige, Grudziądz, nr 267 z 14 XI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_267_260959/page/n1) · DE  
+   Zapowiedź: 20 grudnia jarmark w Brzeźnie Szlacheckim zamiast tego, który się nie odbył. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
