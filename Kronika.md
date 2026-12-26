@@ -32,7 +32,7 @@ Przy Macieju Prądzieńskim stoi po łacinie: „igni periit”. Pogorzał na je
 
 ### Sto złotych za jeden pal
 
-28 czerwca 1659 roku właściciele wsi zebrali się i spisali, czego nie wolno sąsiadowi. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Trwała jeszcze wojna ze Szwedami. Ludzie w Brzeźnie układali się o płoty.
+28 czerwca 1659 roku właściciele wsi zebrali się i spisali, czego nie wolno sąsiadowi. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Trwała jeszcze wojna ze Szwedami.
 
 - Kto wyrwie z cudzego płotu choć jeden pal, płaci sto złotych.
 - Kto zetnie dąb, płaci sto [czerwonych złotych](https://adamzorib.github.io/czarne/slownik.html#floren). Pół dostaje sąd, pół ten, komu szkodę zrobiono.
@@ -44,7 +44,7 @@ Jest i życzenie. Jeżeli „Pan Bóg dał lepszy czas i pokój”, postawią 
 
 ### Czternaście podpisów
 
-Pod umową jest czternaście nazwisk. Teraz dziewięciu z tych ludzi nazywa się Brzeziński, a tylko jeden Prądziński. Żeby Brzezińskich odróżnić, dodawano przydomki: Tyborc, Bastian, Kayca, Myk. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
+Pod umową jest czternaście nazwisk. Dziewięciu z tych ludzi nazywa się Brzeziński, a tylko jeden Prądziński. W 1570 roku przeważali Prądzieńscy. Żeby Brzezińskich odróżnić, dodawano przydomki: Tyborc, Bastian, Kayca, Myk. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
 Przy dwunastu nazwiskach dopisano: „trzymając się pióra”. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Tak zwykle podpisywali się ludzie, którzy nie umieli pisać. Pisał kto inny, a oni dotykali pióra. Umowa była ważna.
 
@@ -52,7 +52,7 @@ Przy dwunastu nazwiskach dopisano: „trzymając się pióra”. [3](https://pol
 
 Podpisy pod umową sąsiadów. Skrót „m. ppr.” oznacza, że ktoś podpisał się sam. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
-## 1716–1789 · „Tak jako w Koczali”
+## 1716–1843 · „Tak jako w Koczali”
 
 W 1716 roku szlachta z Brzeźna zamówiła nowy kościół. Cieśla miał za wzór kościół w sąsiedniej okolicy. [4](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8)
 
@@ -114,7 +114,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [86](https://w
 
 ## 1860–1918 · „Eldorado”
 
-W 1753 roku wieś miała 230 mieszkańców, w 1871 roku 1191. [8](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Zrobiło się ciasno.
+W 1871 roku wieś miała 1191 mieszkańców, ponad pięć razy więcej niż w 1753 roku. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Zrobiło się ciasno.
 
 ### Świnie w ogrodach
 
@@ -128,7 +128,7 @@ Całe stada świń. Skarga z Brzeźna w druku sejmowym. [12](https://www.digit
 
 Gospodarze chcieli, żeby za szkody płacił właściciel domu. Komisja sejmowa odmówiła jednogłośnie. Uznała, że swoboda osiedlania się to najważniejsze prawo ludzi bez majątku. [12](https://www.digitale-sammlungen.de/de/view/bsb10517989?page=551) Co mówiło tych 112 rodzin, nie wiemy. Mamy tylko skargę jednej strony.
 
-### Sto osiemdziesiąt jeden i sześćset dwanaście
+### Kto umiał czytać i pisać
 
 W 1871 roku spis zapytał, kto umie czytać i pisać. Liczono ludzi od dziesięciu lat wzwyż. Umiało 181 osób. Nie umiało 612. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
@@ -260,13 +260,13 @@ W listopadzie 1906 roku gazeta podała, kto zdał w Gdańsku państwowy egzam
 
 W sierpniu 1910 roku nauczyciel Schlumm znalazł w pobliskim Gliśnie skamieniały koral. Ważył około czterech kilogramów. Miał pojechać do Berlina, do państwowego instytutu geologicznego. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_194_165321/page/n1) Czy tam trafił, nie wiemy.
 
-### Tysiąc sześćdziesięciu ośmiu czy czterdziestu trzech?
+### Ilu było Kaszubów?
 
 Na początku lat dziewięćdziesiątych XIX wieku Stefan Ramułt policzył w Brzeźnie 1068 Kaszubów, 350 Niemców i 18 Żydów. [19](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1910 roku spis podał inaczej: język polski 953 osoby, niemiecki 364, a kaszubski tylko 43. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ludzie byli najpewniej w większości ci sami. Ale Ramułt liczył Kaszubów, a urzędnicy pytali o język.
 
 ### Pieniądze na szosę
 
-W sierpniu 1911 roku władze prowincji przyznały powiatowi 80 262 marki na szosę do Brzeźna. Miała biec od miejsca Wüsthof przez Altbraa, dziś najpewniej Starą Brdę, i przez Schneidemühl. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) Tak samo nazywała się po niemiecku Piła, ale tu chodzi o inne, małe miejsce po drodze. Gdzie leżało, nie wiemy. Kiedy ją skończono, nie wiemy.
+W sierpniu 1911 roku władze prowincji przyznały powiatowi 80 262 marki na szosę do Brzeźna. Miała biec od miejsca Wüsthof przez Altbraa, dziś najpewniej Starą Brdę, i przez Schneidemühl. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) Tak samo nazywała się po niemiecku Piła, ale tu chodzi o inne, małe miejsce po drodze. Gdzie leżało i kiedy skończono szosę, nie wiemy.
 
 ### Bale i słoma
 
@@ -306,11 +306,13 @@ Franz Stanislawski był na listach pięć razy. W styczniu i w kwietniu 1915,
 
 Po pierwszej wojnie światowej Brzeźno znalazło się na samym końcu Polski. Niemcy nazwali to miejsce „Briesener Zipfel”, cypel brzeźniowski. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
 
-### Wiec
+### Hiszpanka
 
-Jesienią 1918 roku przyszła hiszpanka. Pierwszy w parafii umarł dwudziestopięcioletni Jan Spiczak Brzeziński. Do końca roku zmarło na nią jeszcze pięć osób. [53](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+Jesienią 1918 roku przyszła hiszpanka, groźna grypa. Pierwszy w parafii umarł dwudziestopięcioletni Jan Spiczak Brzeziński. Do końca roku zmarło na nią jeszcze pięć osób. [53](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-1 grudnia we wsi zebrały się na wiecu dwie parafie, Brzeźno i [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/). Byli ksiądz Władysław Rygielski i nauczyciel Rompa. Delegatem na sejm w Poznaniu wybrano rolnika Augustyna Lwa-Kiedrowskiego. [53](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Potem uzbrojeni ludzie z Brzeźna rozbroili niemiecką straż. Niemcy przysłali większy oddział i ich wyparli. [52](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa)
+### Wiec dwóch parafii
+
+1 grudnia 1918 roku we wsi zebrały się na wiecu dwie parafie, Brzeźno i [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/). Byli ksiądz Władysław Rygielski i nauczyciel Rompa. Delegatem na sejm w Poznaniu wybrano rolnika Augustyna Lwa-Kiedrowskiego. [53](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Potem uzbrojeni ludzie z Brzeźna rozbroili niemiecką straż. Niemcy przysłali większy oddział i ich wyparli. [52](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa)
 
 W 1919 roku Kiedrowski stanął na zebraniu, które prowadził niemiecki [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat). Oficjalnie zgłosił wniosek, żeby te ziemie należały do Polski. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
 
@@ -332,13 +334,11 @@ Wikipedia podaje, że traktat wersalski zostawiał okolice Brzeźna Niemcom. [73
 
 Kiedrowski został wójtem Brzeźna i Łąkiego. W 1920 roku radni z Łąkiego wybrali sołtysem gospodarza Kapiszkę. Wójtowi się nie spodobał. Napisał staroście, że Kapiszka „nie potrafi nawet dobrze pisać po polsku”. Starosta posłuchał wójta. Potem w starostwie uznano to za przedwczesne i dopisano, że trzeba nowych wyborów. [55](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf) Cała historia jest w [kronice Łąkiego](https://adamzorib.github.io/lakie/#wybory1920).
 
-Dwieście sześćdziesiąt jeden lat wcześniej w Brzeźnie wystarczyło trzymać się pióra.
-
 ### Mischke zamiast Myszki
 
 W listopadzie 1920 roku Johann i Bernhard Myszka z Kilonii dostali zgodę na nowe nazwisko: Mischke. Johann urodził się w Brzeźnie, a Bernhard w „Brezno”, czyli najpewniej też tutaj. Obaj robili formy w odlewni i mieszkali pod jednym adresem. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BXJFVKAGJWXQVK5K44UO2CC2FFHYMMO?issuepage=10) Miesiąc później nazwisko Mischke dostał Roman Myszke z Gelsenkirchen. Pracował na kolei i też urodził się w Brzeźnie. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLKHVJIXH7YGXRG43PON4ASMMTOQFASU?issuepage=10)
 
-W kwietniu 1921 roku operator dźwigu Franz Stanislawski, urodzony w Brzeźnie, został Stukem. Mieszkał w Leteln koło Minden. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8) Dlaczego ci ludzie zmienili nazwiska, ogłoszenia nie mówią. Wiemy tylko, że od listopada 1919 roku było na to w Prusach osobne rozporządzenie. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8)
+W kwietniu 1921 roku operator dźwigu Franz Stanislawski, urodzony w Brzeźnie, został Stukem. Mieszkał w Leteln koło Minden. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8) Człowiek o tym samym imieniu i nazwisku jest na listach strat z 1917 roku jako zabity. [91](https://doi.org/10.5281/zenodo.18330751) Byli to więc najpewniej dwaj ludzie. Dlaczego ci ludzie zmienili nazwiska, ogłoszenia nie mówią. Wiemy tylko, że od listopada 1919 roku było na to w Prusach osobne rozporządzenie. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8)
 
 ### Mowa w Brusach
 
@@ -364,7 +364,11 @@ W budżetowym roku 1926/27 powiat wybudował szosę z Brzeźna przez Borowy M�
 
 W 1927 roku w Brzeźnie pojawił się tyfus brzuszny. Prędko wygasł. Szkołę zamknięto na miesiąc, a granicę z Niemcami na trzy. [37](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_013_213_07_HD_009_207601)
 
+### Ksiądz w dawnej karczmie
+
 Reporter, który przyjechał tu wiosną 1927 roku, zastał księdza Alojzego Rapiora w dawnej karczmie. Spod tynku wychodził stary napis: „Schankwirtschaft”, czyli wyszynk. [43](https://archive.org/details/kpbc.umk.pl.publikacja27092_185653)
+
+### Przejście graniczne numer 31
 
 Granicę wolno było przekraczać na drodze z Piaszczyny (po niemiecku Reinwasser) do Brzeźna. Zapisano ją jako przejście numer 31 w umowie, którą oba państwa podpisały w Poznaniu w grudniu 1925 roku. Umowa weszła w życie 1 stycznia 1928 roku. Numer 32 miały [Konarzyny](https://adamzorib.github.io/konarzyny/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1)
 
@@ -396,7 +400,7 @@ W tym samym roku baron Tadeusz Lerchenfeld z [Żychc](https://adamzorib.github.
 
 18 grudnia 1933 roku w szkole otwarto ochronkę, na początek dla dwanaściorga dzieci. Prowadziły ją dwie boromeuszki z Chojnic. Miały też pielęgnować chorych. W poniedziałki i czwartki przyjeżdżał lekarz i przyjmował na plebanii. [44](https://polona.pl/preview/b7e09981-e193-4a3c-9f24-326d1e04f15b)
 
-### „Zupełnie zła”
+### Ziemia „zupełnie zła”
 
 W 1936 roku gmina Brzeźno miała 3350 mieszkańców, pięć szkół i trzy straże ogniowe. Ziemia w czterech piątych była „zupełnie zła”. Wielu gospodarzy trzymało owce. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001) Drewniany kościół z XVIII wieku odnowiono w 1908 roku. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
 
@@ -434,11 +438,11 @@ W tych samych dniach przyszli do wsi uciekinierzy z Niemiec. 18 sierpnia gazet
 
 1 września o 4.45 niemiecki pułk straży granicznej przekroczył granicę. Celem był „Briesener Zipfel”. Pułk miał odciąć Polaków na linii jezior i rzeki. Straż graniczna wycofała się, zanim zamknęło się okrążenie. Niemiecka relacja mówi, że na północy do południa było po wszystkim, bez walki. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
 
-### Pierwszy rząd
+### Polegli i zamordowani
 
-Kierownik szkoły Franciszek Hinz był porucznikiem rezerwy. Poległ 13 września, prowadząc swoich żołnierzy do ataku pod wsią Cyganka, na wschód od Warszawy. [58](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/jozef-wozniak)
+Franciszek Hinz, kierownik szkoły, stał przy drodze na defiladzie 15 sierpnia. Był porucznikiem rezerwy. Poległ 13 września, prowadząc swoich żołnierzy do ataku pod wsią Cyganka, na wschód od Warszawy. [58](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/jozef-wozniak)
 
-Wójta Augustyna Lwa-Kiedrowskiego aresztowano 24 października. Niedługo potem Niemcy go zamordowali. [52](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa) Miał 66 lat. [52](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa)
+Wójta Augustyna Lwa-Kiedrowskiego aresztowano 24 października. Niedługo potem Niemcy go zamordowali. Miał 66 lat. [52](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa)
 
 Leon Cherek trafił do niewoli radzieckiej, do obozu w Ostaszkowie. W kwietniu 1940 roku był na liście skazanych na śmierć. Zamordowano go w Twerze. [59](http://strazgranicznabrzezno.cba.pl/index.php/ciekawe-artykuly/48-katyn-ocalic-od-zapomnienia-w-brzeznie-szlacheckim) Tak samo zginął Paweł Janicki, który wcześniej służył w Brzeźnie. [59](http://strazgranicznabrzezno.cba.pl/index.php/ciekawe-artykuly/48-katyn-ocalic-od-zapomnienia-w-brzeznie-szlacheckim)
 
@@ -468,7 +472,7 @@ W czasie okupacji w Brzeźnie byli niemieccy żandarmi. W lipcu 1942 roku pr
 
 Po wojnie granica przesunęła się daleko na zachód. Brzeźno przestało być cyplem.
 
-### Czas najwyższy
+### Autobus, parafia i gromada
 
 W grudniu 1945 roku gazeta upomniała się o autobus pocztowy z Chojnic do Brzeźna. Przed wojną jeździł. Kolei tu nie było. [49](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-115273_263860)
 
@@ -480,13 +484,13 @@ W 1960 roku młoda nauczycielka Ludwika Kosikowska mogła wybrać wieś. Wybra
 
 ### Pióro do ręki
 
-Jesienią przyjechało do niej z Chojnic dwóch działaczy partii. Podsunęli deklarację. „Wtykali pióro do ręki”, wspominała po latach. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
+Jesienią 1960 roku do Ludwiki Kosikowskiej przyjechało z Chojnic dwóch działaczy partii. Podsunęli deklarację. „Wtykali pióro do ręki”, wspominała po latach. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
 
 Odpowiedziała, że niczego nie podpisze. Zaczęli ją obrażać. „Otworzyłam drzwi i kazałam im wyjść. Wyszli”. Na Dzień Nauczyciela nie dostała nagrody. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
 
 ### „Kafe Klacz”
 
-Uczyła w Brzeźnie dwanaście lat. [66](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf) Pilnowała szkolnego kiosku i zbierała od dzieci oszczędności, na każdej przerwie. Wieczorami w świetlicy ktoś grał na akordeonie. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
+Ludwika Kosikowska uczyła w Brzeźnie dwanaście lat. [66](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf) Pilnowała szkolnego kiosku i zbierała od dzieci oszczędności, na każdej przerwie. Wieczorami w świetlicy ktoś grał na akordeonie. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
 
 Raz do roku była wielka zabawa. Nazywała się „Kafe Klacz”. Stoły zastawiano jak na wesele, grała orkiestra dęta z Brzeźna. Bawiono się do białego rana. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
 
@@ -506,21 +510,23 @@ Pod pomnikiem zamurowano dzban. Jest w nim zapisane, co zrobili Kaszubi i kto 
 
 O ten sam mandat ubiegało się trzech ludzi. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) W pierwszej turze nikt go nie zdobył. Klonczyński był drugi. [115](https://api.sejm.gov.pl/eli/acts/MP/1989/149/text.pdf) Gazeta pisała, że w Lipnicy nikt nie dopuszcza myśli, by przegrał w drugiej. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4019) 18 czerwca dostał 35 272 głosy. Wygrał Marian Kędzierski, lekarz weterynarii z fermy świń w Suchorzu. Miał 48 693 głosy. [116](https://api.sejm.gov.pl/eli/acts/MP/1989/151/text.pdf) [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
 
-### Wieża
+### Upadek wieży telefonicznej
 
 Pod koniec maja 2001 roku za wsią runęła wieża telefonii komórkowej. Wiał silny wiatr, ale wstępnie ustalono, że to nie mogła być jedyna przyczyna. Wcześniej wieżę konserwowano. Nikomu nic się nie stało. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70391)
 
-### Dąb i kamień
+### Pamięć o strażnikach i policjantach
 
 25 września 2016 roku odsłonięto miejsce pamięci strażników granicznych i policjantów z Gochów. Przyjechał Mieczysław Cherek, syn komendanta. [60](http://strazgranicznabrzezno.cba.pl/index.php/miejsce-pamieci/uroczystosc-odsloniecia-i-poswiecenia-miejsca-pamieci-pomordowanym-i-poleglym-funkcjonariuszom-strazy-granicznej-i-policji-panstwowej) Obok zaplanowano Dąb Pamięci dla dwóch policjantów zamordowanych w 1940 roku. [59](http://strazgranicznabrzezno.cba.pl/index.php/ciekawe-artykuly/48-katyn-ocalic-od-zapomnienia-w-brzeznie-szlacheckim)
-
-W sierpniu 2023 roku odegrano w Brzeźnie bitwę pod Wiedniem. Jak 340 lat wcześniej, „wygrały nasze wojska”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81954)
 
 ### Remiza i kapliczka
 
 W sierpniu 2020 roku gazeta podała, że w Brzeźnie zaczęła się przebudowa strażackiej remizy. Miały w niej być także pomieszczenia dla mieszkańców. Prace na ten rok wyceniono na 185 tysięcy złotych, a cały plan na prawie 500 tysięcy. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68921) Na dokończenie gmina dostała 410 tysięcy z rządowego funduszu. Przebudowaną remizę otwarto 2 października 2021 roku. [119](https://piotrmuller.pl/2021/10/03/sobotnie-popoludnie-posel-piotr-muller-mial-przyjemnosc-spedzic-w-brzeznie-szlacheckim/)
 
 Jesienią 2020 roku remontowano kapliczkę na skraju wsi. Jest z polnych kamieni. W środku stała gipsowa figura Marii z lat siedemdziesiątych. Poprzednia się rozsypała. Sołtys szukał w różnych miejscach, kiedy powstała, i niczego nie znalazł. „Myślałem, że znajdziemy jakieś daty przy jej rozbiórce, ale nic nie było”, powiedział gazecie. Sądził, że zbudowano ją przed 1900 rokiem. Za remont płacili mieszkańcy ze składek, a część dał fundusz sołecki. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69196)
+
+### Bitwa pod Wiedniem w Brzeźnie
+
+W sierpniu 2023 roku odegrano w Brzeźnie bitwę pod Wiedniem. Jak 340 lat wcześniej, „wygrały nasze wojska”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81954)
 
 ### Sześć chałup
 
@@ -576,27 +582,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1885** — Wyrok za spis bydła. [16](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331494/page/n1/mode/1up)
 
-**VIII 1887** — Gazeta pisze o pożyczce na wspólnego ogiera, 1500 marek. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_183_152649/page/n1)
-
 **1887** — Szkoła z trzema klasami i trzema nauczycielami. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up)
 
-**1889** — Botanik Schultz w gościnie u naczelnika Hoffmanna. [85](https://www.digitale-sammlungen.de/de/view/bsb11521548?page=177)
-
-**VII 1890** — Sąd w Grudziądzu uniewinnia Mathiasa von Bastian-Brzczinskiego z Brzeźna. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_176_232219/page/n4)
-
-**3 VII 1894** — Nauczyciel z Brzeźna pokazuje kolegom lekcję rachunków. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4)
-
-**II 1896** — Gazeta radzi H. N., jak dostać się do marynarki. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQH4TVGPBVTR55QDP4RPDWHQPL3P7DFJ?issuepage=6)
-
 **X 1896** — Wściekły kot gryzie ludzi. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_245_257808/page/n4)
-
-**6 II 1897** — Ogłoszenie: książeczka o tym, jak pozbyć się długów. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_031_264003/page/n3)
 
 **17 VIII 1897** — „Potrzebny jest lekarz”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
 
 **4 X 1898** — Leśny strzela do gospodarza wracającego z jarmarku. [25](https://archive.org/details/jbc.bj.uj.edu.pl.0108_NDIGCZAS036476_100918154/page/n0/mode/1up)
-
-**II 1900** — Johann Falk sprzedaje wiatrak na rozbiórkę. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_026_260125/page/n6)
 
 **I 1902** — Wyrok za dół zostawiony przy drodze. [87](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0)
 
@@ -606,11 +598,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1905** — Berlińska gazeta twierdzi, że Brzezińscy nosili kiedyś niemieckie nazwiska. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNJY5QDVS6PWU6KLCN2NQWNCAZVU53QM?issuepage=10)
 
-**XI 1906** — Gazeta podaje, że garncarz Wiener zdał egzamin na dezynfektora. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
-
 **1908** — Odnowienie kościoła. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
-
-**VIII 1910** — Nauczyciel Schlumm znajduje w Gliśnie skamieniały koral. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_194_165321/page/n1)
 
 **1 XII 1910** — 1361 mieszkańców, 163 domy. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
@@ -621,6 +609,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914** — Lorentz wydaje baśń z Brzeźna. [31](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
 
 **1914–1919** — Listy strat z wojny. Przy 49 nazwiskach słowo „nie żyje”. [91](https://doi.org/10.5281/zenodo.18330751)
+
+**jesień 1918** — Hiszpanka, groźna grypa. Do końca roku umiera na nią w parafii sześć osób. [53](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 **1 XII 1918** — Wiec dwóch parafii. [53](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
@@ -636,6 +626,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1927** — Tyfus. Granica zamknięta na trzy miesiące. [37](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_013_213_07_HD_009_207601)
 
+**1 I 1928** — Wchodzi w życie umowa o granicy. Droga z Piaszczyny do Brzeźna to przejście numer 31. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1)
+
 **VI 1930** — Kos z Brzeźna wozi ludzi pocztowym autobusem wzdłuż granicy. [133](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
 
 **VII 1931** — Gazeta o trzech krowach bez kupca. [47](https://polona.pl/preview/16a10293-e39c-47d2-bced-312a7c2e9b24)
@@ -648,7 +640,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1936** — Gmina ma 3350 mieszkańców i pięć szkół. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
 
-**20 IV 1938** — Siedem strzałów pod Łąkiem. [56](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/czeslaw-chludzinski)
+**20 IV 1938** — Strażnicy z Łąkiego strzelają siedem razy w górę. Zatrzymują około 34 robotników. [56](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/czeslaw-chludzinski)
 
 **15 VIII 1939** — Defilada w Święto Żołnierza. [57](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/rudolf-gruszka)
 
@@ -660,11 +652,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 X 1939** — Aresztowanie wójta Kiedrowskiego. [52](http://strazgranicznabrzezno.cba.pl/index.php/granica-ii-rp-1918-1939/wojna-palikowa)
 
+**IV 1940** — Komendant policji Leon Cherek na liście skazanych. Zamordowano go w Twerze. [59](http://strazgranicznabrzezno.cba.pl/index.php/ciekawe-artykuly/48-katyn-ocalic-od-zapomnienia-w-brzeznie-szlacheckim)
+
 **3 III 1945** — Wchodzi 70. Armia. [64](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-22-2026.pdf)
 
 **1954** — Brzeźno i Łąkie w jednej gromadzie. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS003790_1954_012)
 
 **1960** — Przyjeżdża nauczycielka Ludwika Kosikowska. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
+
+**jesień 1960** — Nauczycielka odmawia podpisania deklaracji partyjnej. [65](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
 
 **18 IX 1983** — Obelisk „Kaszubi pod Wiedniem”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3819)
 
