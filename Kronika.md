@@ -1115,10 +1115,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 9–10: lista nazwisk, które gazeta uważa za spolszczone. — Odczyt ze skanu · XII 2026
 
 105. [Deutsche Tageszeitung, 26 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SGESCBNHRJZ463V36RH2PGVT4GFTGVVG?issuepage=7) · DE  
-   S. 7: dwadzieścia spalonych zagród w Brzeźnie. — Tekst rozpoznany maszynowo · XII 2026
+   S. 7: dwadzieścia spalonych zagród w Brzeźnie. — Odczyt ze skanu · XII 2026
 
 106. [Kölnische Zeitung, 26 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4KPPI3EM74QQUZEAZ7T53XIX3KWMTPQP?issuepage=6) · DE  
-   S. 6: osiemnaście spalonych zagród w Brzeźnie. — Tekst rozpoznany maszynowo · XII 2026
+   S. 6: osiemnaście spalonych zagród w Brzeźnie. — Odczyt ze skanu · XII 2026
 
 107. [Deutsche Tageszeitung, 26 VI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7W7ZCZ7UFGITDQIRW52L2PF2RB3KVE74?issuepage=3) · DE  
    S. 3: przebieg nowej granicy według mapy dołączonej do traktatu. — Odczyt ze skanu · XII 2026
@@ -1127,7 +1127,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 1: ten sam opis z błędem: „na wschód” od Brzeźna. — Odczyt ze skanu · XII 2026
 
 109. [Laupheimer Verkündiger, 28 VI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKX3MTW5ZGKCJ3D3G7VZIWDTGE4HN6Q6?issuepage=8) · DE  
-   S. 8: ten sam błąd. — Tekst rozpoznany maszynowo · XII 2026
+   S. 8: ten sam błąd. — Odczyt ze skanu · XII 2026
 
 110. [Deutscher Reichsanzeiger, 13 XII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BXJFVKAGJWXQVK5K44UO2CC2FFHYMMO?issuepage=10) · DE  
    S. 10: dwaj Myszkowie z Kilonii dostają nazwisko Mischke. — Odczyt ze skanu · XII 2026
@@ -1136,7 +1136,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 10: Roman Myszke z Gelsenkirchen dostaje nazwisko Mischke. — Odczyt ze skanu · XII 2026
 
 112. [Deutscher Reichsanzeiger, 26 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8) · DE  
-   S. 8: Franz Stanislawski dostaje nazwisko Stuke. — Tekst rozpoznany maszynowo · XII 2026
+   S. 8: Franz Stanislawski dostaje nazwisko Stuke. — Odczyt ze skanu · XII 2026
 
 113. [Deutscher Reichsanzeiger, 11 I 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1) · DE  
    S. 1: spis dróg celnych między Niemcami a Polską, umowa z 2 grudnia 1925 roku. — Odczyt ze skanu · XII 2026
