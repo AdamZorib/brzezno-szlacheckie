@@ -440,7 +440,9 @@ Pod pomnikiem zamurowano dzban. Jest w nim zapisane, co zrobili Kaszubi i kto 
 
 ### Kandydat
 
-4 czerwca 1989 roku do sejmu kandydował rolnik z Brzeźna, Franciszek Kłonczyński. W pierwszej turze nie wszedł. Gazeta pisała, że w Lipnicy nikt nie dopuszcza myśli, by przegrał w drugiej. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4019) Jej wyniku w gazetach, które przejrzeliśmy, nie znaleźliśmy.
+4 czerwca 1989 roku do sejmu kandydował rolnik z Brzeźna, Franciszek Klonczyński. W 1983 roku był w komitecie obchodów rocznicy bitwy pod Wiedniem. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4019) Przed wyborami wystąpił na Święcie Ludowym w Słosinku. Zapowiedział tam, że pójdzie do sejmu z batem, by „rozgonić to leniwe towarzystwo, które nie chce pomóc polskiemu rolnikowi”. Znamy to ze wspomnienia w gazecie z 2020 roku. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68805)
+
+O ten sam mandat ubiegało się trzech ludzi. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) W pierwszej turze nikt go nie zdobył. Klonczyński był drugi. [115](https://api.sejm.gov.pl/eli/acts/MP/1989/149/text.pdf) Gazeta pisała, że w Lipnicy nikt nie dopuszcza myśli, by przegrał w drugiej. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4019) 18 czerwca dostał 35 272 głosy. Wygrał Marian Kędzierski, lekarz weterynarii z fermy świń w Suchorzu. Miał 48 693 głosy. [116](https://api.sejm.gov.pl/eli/acts/MP/1989/151/text.pdf) [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
 
 ### Wieża
 
@@ -451,6 +453,12 @@ Pod koniec maja 2001 roku za wsią runęła wieża telefonii komórkowej. Wiał
 25 września 2016 roku odsłonięto miejsce pamięci strażników granicznych i policjantów z Gochów. Przyjechał Mieczysław Cherek, syn komendanta. [60](http://strazgranicznabrzezno.cba.pl/index.php/miejsce-pamieci/uroczystosc-odsloniecia-i-poswiecenia-miejsca-pamieci-pomordowanym-i-poleglym-funkcjonariuszom-strazy-granicznej-i-policji-panstwowej) Obok zaplanowano Dąb Pamięci dla dwóch policjantów zamordowanych w 1940 roku. [59](http://strazgranicznabrzezno.cba.pl/index.php/ciekawe-artykuly/48-katyn-ocalic-od-zapomnienia-w-brzeznie-szlacheckim)
 
 W sierpniu 2023 roku odegrano w Brzeźnie bitwę pod Wiedniem. Jak 340 lat wcześniej, „wygrały nasze wojska”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81954)
+
+### Remiza i kapliczka
+
+W sierpniu 2020 roku gazeta podała, że w Brzeźnie zaczęła się przebudowa strażackiej remizy. Miały w niej być także pomieszczenia dla mieszkańców. Prace na ten rok wyceniono na 185 tysięcy złotych, a cały plan na prawie 500 tysięcy. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68921) Na dokończenie gmina dostała 410 tysięcy z rządowego funduszu. Przebudowaną remizę otwarto 2 października 2021 roku. [119](https://piotrmuller.pl/2021/10/03/sobotnie-popoludnie-posel-piotr-muller-mial-przyjemnosc-spedzic-w-brzeznie-szlacheckim/)
+
+Jesienią 2020 roku remontowano kapliczkę na skraju wsi. Jest z polnych kamieni. W środku stała gipsowa figura Marii z lat siedemdziesiątych. Poprzednia się rozsypała. Sołtys szukał w różnych miejscach, kiedy powstała, i niczego nie znalazł. „Myślałem, że znajdziemy jakieś daty przy jej rozbiórce, ale nic nie było”, powiedział gazecie. Sądził, że zbudowano ją przed 1900 rokiem. Za remont płacili mieszkańcy ze składek, a część dał fundusz sołecki. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69196)
 
 ### Sześć chałup
 
@@ -586,11 +594,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **4 VI 1989** — Rolnik z Brzeźna kandyduje do sejmu. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4019)
 
+**18 VI 1989** — Druga tura. Franciszek Klonczyński przegrywa. [116](https://api.sejm.gov.pl/eli/acts/MP/1989/151/text.pdf)
+
 **2000** — Syn komendanta Cherka dostaje listę z nazwiskiem ojca. [59](http://strazgranicznabrzezno.cba.pl/index.php/ciekawe-artykuly/48-katyn-ocalic-od-zapomnienia-w-brzeznie-szlacheckim)
 
 **V 2001** — Pada wieża telefonii komórkowej. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70391)
 
 **25 IX 2016** — Miejsce pamięci strażników i policjantów. [60](http://strazgranicznabrzezno.cba.pl/index.php/miejsce-pamieci/uroczystosc-odsloniecia-i-poswiecenia-miejsca-pamieci-pomordowanym-i-poleglym-funkcjonariuszom-strazy-granicznej-i-policji-panstwowej)
+
+**VIII 2020** — Zaczyna się przebudowa remizy. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68921)
+
+**XI 2020** — Remont kapliczki z polnych kamieni. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69196)
+
+**2 X 2021** — Otwarcie przebudowanej remizy. [119](https://piotrmuller.pl/2021/10/03/sobotnie-popoludnie-posel-piotr-muller-mial-przyjemnosc-spedzic-w-brzeznie-szlacheckim/)
 
 **VIII 2023** — Bitwa pod Wiedniem odegrana we wsi. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81954)
 
@@ -680,7 +696,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Kazimierz Żmuda-Trzebiatowski** — gospodarz z Gliśna, podarował kamień na obelisk
 
-**Franciszek Kłonczyński** — rolnik, kandydat do sejmu w 1989 roku
+**Franciszek Klonczyński** — rolnik, kandydat do sejmu w 1989 roku
 
 ### Gdzie szukać śladów rodziny?
 
@@ -981,7 +997,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Odsłonięcie obelisku „Kaszubi pod Wiedniem” 18 września 1983 — Tekst rozpoznany maszynowo · XII 2026
 
 69. [Głos Pomorza, nr 140, czerwiec 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4019) · PL  
-   Franciszek Kłonczyński, rolnik z Brzeźna, kandydat na posła — Tekst rozpoznany maszynowo · XII 2026
+   Franciszek Klonczyński, rolnik z Brzeźna, kandydat na posła — Tekst rozpoznany maszynowo · XII 2026
 
 70. [Dziennik Bałtycki, 31 maja lub 1 czerwca 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70391) · PL  
    Zawaliła się wieża telefonii Centertel w Brzeźnie — Tekst rozpoznany maszynowo · XII 2026
@@ -1114,6 +1130,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 113. [Deutscher Reichsanzeiger, 11 I 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1) · DE  
    S. 1: spis dróg celnych między Niemcami a Polską, umowa z 2 grudnia 1925 roku. — Odczyt ze skanu · XII 2026
+
+114. [Głos Pomorza, 16 V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) · PL  
+   Lista kandydatów: mandat nr 348 (ZSL), Marian Kędzierski, Franciszek Klonczyński i Bronisław Luty. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Monitor Polski 1989, nr 21, poz. 149, obwieszczenie Państwowej Komisji Wyborczej z 8 czerwca 1989](https://api.sejm.gov.pl/eli/acts/MP/1989/149/text.pdf) · PL  
+   Pierwsza tura, mandat nr 348: Kędzierski 52 647 głosów, Klonczyński 22 914, Luty 21 438. — Sprawdzono ze źródłem · XII 2026
+
+116. [Monitor Polski 1989, nr 21, poz. 151, obwieszczenie Państwowej Komisji Wyborczej z 20 czerwca 1989](https://api.sejm.gov.pl/eli/acts/MP/1989/151/text.pdf) · PL  
+   S. 349, druga tura 18 czerwca, mandat nr 348: Kędzierski 48 693 głosy, Klonczyński 35 272. — Sprawdzono ze źródłem · XII 2026
+
+117. [Głos Dziennik Pomorza, 10 VII 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68805) · PL  
+   S. 9: wspomnienie Święta Ludowego w Słosinku przed wyborami w 1989 roku, wystąpienie Franciszka Klonczyńskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Głos Dziennik Pomorza, 24 VIII 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68921) · PL  
+   S. 5: „Przebudowa remizy strażackiej” w Brzeźnie Szlacheckim, 185 tys. zł, cały projekt prawie 500 tys. zł. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Strona posła Piotra Müllera, 3 X 2021](https://piotrmuller.pl/2021/10/03/sobotnie-popoludnie-posel-piotr-muller-mial-przyjemnosc-spedzic-w-brzeznie-szlacheckim/) · PL  
+   Otwarcie przebudowanej remizy w Brzeźnie Szlacheckim w sobotę, 410 tys. zł z funduszu rządowego. — Sprawdzono ze źródłem · XII 2026
+
+120. [Głos Dziennik Pomorza, 2 XI 2020](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69196) · PL  
+   S. 5: „Stuletnia kapliczka w Brzeźnie Szlacheckim w remoncie”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
