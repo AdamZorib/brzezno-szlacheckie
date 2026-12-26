@@ -146,6 +146,14 @@ Maj i czerwiec były upalne. Rośliny wyprzedzały kalendarz o miesiąc, a na
 
 3 lipca 1894 roku w [Przechlewie](https://adamzorib.github.io/przechlewo/) spotkali się nauczyciele z okręgu Przechlewo. Przewodniczył inspektor szkolny Katluhn. Nauczyciel Brzezynski z Brzeźna Szlacheckiego pokazał kolegom lekcję rachunków dla szkoły, w której jest jedna klasa, a w niej pięć oddziałów naraz. W Brzeźnie klas było więcej, w 1887 roku trzy. [18](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n124/mode/1up) Siegel z [Pietrzykowa](https://adamzorib.github.io/pietrzykowo/) mówił potem, dlaczego szkoła i dom powinny trzymać się razem. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4)
 
+### Listy do redakcji
+
+„Berliner Abendpost” odpowiadała czytelnikom na swoich stronach. Podawała tylko inicjały i miejscowość. W sierpniu 1890 roku odpisała H. M. z Brzeźna, gdzie w Berlinie można kupić esencję Hien-Fong doktora Schoepfera. Sprzedawała ją drogeria. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IBGRDMLALNIJUH5MRZUMNQY5IIIGEY2L?issuepage=6)
+
+W lutym 1896 roku odpowiedź dostał H. N. z Brzeźna. Najpewniej chciał służyć w marynarce. Redakcja radziła, żeby wyrobił sobie zaświadczenie o zgłoszeniu i napisał do marynarzy w Kilonii albo w Wilhelmshaven. Tam mu powiedzą, czy go przyjmą i gdzie ma się zbadać. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQH4TVGPBVTR55QDP4RPDWHQPL3P7DFJ?issuepage=6)
+
+Samych listów nie wydrukowano. Kim byli H. M. i H. N., nie wiemy.
+
 ### Kot, który gryzł
 
 Jesienią 1896 roku w kilku wsiach powiatu zabito psy chore na wściekliznę. W październiku po polach Brzeźna biegał kot. Pogryzł kilka osób i psa, zanim go zabito. Weterynarz powiatowy stwierdził wściekliznę. W okolicznych wsiach zakazano puszczać psy wolno. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_245_257808/page/n4)
@@ -202,6 +210,20 @@ W styczniu 1902 roku gazeta podała wyrok sądu w Chojnicach. Obaj gospodarze
 
 W 1902 roku listonosz Felix Cipkowski dostał 25 marek nagrody. Uratował dwoje dzieci od utonięcia. [26](https://archive.org/details/pbc.gda.pl.X_533_2_1902_nr162) 7 stycznia 1903 roku robotnik Josef Klonczinski uratował z jeziora innego robotnika. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185)
 
+### Noże na zabawie
+
+W trzeci dzień Zielonych Świątek, 24 maja 1904 roku, katolickie stowarzyszenie z Brzeźna poszło na wycieczkę do pobliskiego lasku. Wieczorem miały być tańce w sali Franza von Kiedrowskiego. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TAU4UIV2P22HWHX2YBIFQRKGXZHWYTG4?issuepage=5)
+
+Na salę przyszedł żołnierz na urlopie i jego starszy brat. Według gazety sami zaczęli bójkę z dwoma synami gospodarzy z [Łąkiego](https://adamzorib.github.io/lakie/). Karczmarz kazał im wyjść. Wyciągnęli noże. Zginęli głuchoniemy robotnik i dwudziestoletni syn gospodarza. Kilka osób było rannych. Johann von Kiedrowski wytrącił żołnierzowi nóż z ręki, a żandarm go zatrzymał. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TAU4UIV2P22HWHX2YBIFQRKGXZHWYTG4?issuepage=5)
+
+W październiku braci sądzono w Chojnicach. Rozprawa skończyła się około północy. Żołnierz dostał pięć lat ciężkiego więzienia i usunięto go z wojska. Brat dostał dwa i pół roku więzienia. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ACL2QZLCHFHDQTS3TAPKW5PYX6HAAOAE?issuepage=3) Gazety pisały, że bracia byli podpici, a powodu do bójki nie było. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TAU4UIV2P22HWHX2YBIFQRKGXZHWYTG4?issuepage=5) [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ACL2QZLCHFHDQTS3TAPKW5PYX6HAAOAE?issuepage=3)
+
+### Brzezińscy na liście
+
+W grudniu 1905 roku berlińska gazeta wydrukowała listę polskich nazwisk. Twierdziła, że dawniej były niemieckie, a spolszczyli je polscy księża. Są na niej Brzezińscy z Brzeźna. Według gazety nazywali się kiedyś von Bastian, von Sventow, von Myck i von Spitzack. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNJY5QDVS6PWU6KLCN2NQWNCAZVU53QM?issuepage=10)
+
+To głos jednej strony w sporze o to, czyja jest ta ziemia. Lista wyszła najpierw w piśmie „Ostmark”. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNJY5QDVS6PWU6KLCN2NQWNCAZVU53QM?issuepage=10) Same przydomki nie są zmyślone. W umowie z 1659 roku przy nazwisku Brzeziński stoją już Bastian i Myk. [3](https://polona.pl/preview/65cb856d-f410-42b3-a48b-5f22a9b9b6a8) Bywał też Spiczak Brzeziński. Przydomek odróżniał jedną rodzinę od drugiej. Nie dowodzi, że była niemiecka.
+
 ### Garncarz zdaje egzamin
 
 W listopadzie 1906 roku gazeta podała, kto zdał w Gdańsku państwowy egzamin na dezynfektora. Taki człowiek odkażał mieszkania po chorobach zakaźnych. Na liście jest garncarz Rud. Wiener z Brzeźna Szlacheckiego. Są też chałupnik Herman Bork i nocny stróż Ignatz Wisla, ale przy nich stoi samo „Briesen”. Tak nazywano również Brzeźno koło Człuchowa i miasto Wąbrzeźno, więc nie wiemy, czy i oni byli stąd. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
@@ -227,6 +249,8 @@ W czwartek 21 września 1911 roku o wpół do dziesiątej rano w Brzeźnie z
 Po polsku: spłonął prawie cały koniec od strony Miastka. Adl. Briesen to dawna nazwa wsi. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_225_166381/page/n4)
 
 Rok wcześniej naliczono w Brzeźnie 163 domy. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Czyje zagrody spłonęły i jak je odbudowano, gazeta nie napisała.
+
+Pięć dni po pożarze gazeta z Berlina pisała o dwudziestu zagrodach. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SGESCBNHRJZ463V36RH2PGVT4GFTGVVG?issuepage=7) Gazeta z Kolonii naliczyła osiemnaście. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4KPPI3EM74QQUZEAZ7T53XIX3KWMTPQP?issuepage=6) Część była ubezpieczona tylko na skromne sumy. Wiele rodzin straciło wszystko. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SGESCBNHRJZ463V36RH2PGVT4GFTGVVG?issuepage=7)
 
 ### Złota droga
 
@@ -262,6 +286,12 @@ Jesienią 1918 roku przyszła hiszpanka. Pierwszy w parafii umarł dwudziestop
 
 W 1919 roku Kiedrowski stanął na zebraniu, które prowadził niemiecki [landrat](https://adamzorib.github.io/czarne/slownik.html#landrat). Oficjalnie zgłosił wniosek, żeby te ziemie należały do Polski. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
 
+### Na zachód czy na wschód?
+
+W ostatnich dniach czerwca 1919 roku niemieckie gazety opisały nową granicę. Wzięły ją z mapy dołączonej do traktatu pokojowego. Linia miała dojść „na zachód” od Brzeźna, więc wieś była po polskiej stronie. Polsce miały też przypaść [Kiełpin](https://adamzorib.github.io/kielpin/) i Konarzyny. Pietrzykowo, Trzyniec, Nowa Wieś i [Sąpolno](https://adamzorib.github.io/sapolno/) zostawały w Niemczech. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7W7ZCZ7UFGITDQIRW52L2PF2RB3KVE74?issuepage=3)
+
+Dwie gazety z południa Niemiec wydrukowały jednak „na wschód” od Brzeźna. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BHHWLSHLJMKCY67GAPPD2BMX5OVCQ2W?issuepage=1) [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKX3MTW5ZGKCJ3D3G7VZIWDTGE4HN6Q6?issuepage=8) Według nich wieś zostałaby w Niemczech. To najpewniej zwykła pomyłka w druku. W kilku innych gazetach, które sprawdziliśmy, jest „na zachód”.
+
 ### Przestawione paliki
 
 O tym, jak wytyczano granicę, opowiada się legendę. Wieś miała być polska, ale jej pola i łąki niemieckie. Paliki już stały. Gospodarze poszli po radę do proboszcza. „Przecież pole do pola podobne”, zastanawiał się ksiądz. W nocy paliki powędrowały dalej. Urzędnicy niczego nie zauważyli, a brzeźniacy chętnie pomagali ustawiać słupy. [54](http://brzeznoszlacheckie.pl/index.php?option=com_content&view=article&id=314)
@@ -276,6 +306,12 @@ Kiedrowski został wójtem Brzeźna i Łąkiego. W 1920 roku radni z Łąkie
 
 Dwieście sześćdziesiąt jeden lat wcześniej w Brzeźnie wystarczyło trzymać się pióra.
 
+### Mischke zamiast Myszki
+
+W listopadzie 1920 roku Johann i Bernhard Myszka z Kilonii dostali zgodę na nowe nazwisko: Mischke. Johann urodził się w Brzeźnie, a Bernhard w „Brezno”, czyli najpewniej też tutaj. Obaj robili formy w odlewni i mieszkali pod jednym adresem. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BXJFVKAGJWXQVK5K44UO2CC2FFHYMMO?issuepage=10) Miesiąc później nazwisko Mischke dostał Roman Myszke z Gelsenkirchen. Pracował na kolei i też urodził się w Brzeźnie. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLKHVJIXH7YGXRG43PON4ASMMTOQFASU?issuepage=10)
+
+W kwietniu 1921 roku operator dźwigu Franz Stanislawski, urodzony w Brzeźnie, został Stukem. Mieszkał w Leteln koło Minden. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8) Dlaczego ci ludzie zmienili nazwiska, ogłoszenia nie mówią. Wiemy tylko, że od listopada 1919 roku było na to w Prusach osobne rozporządzenie. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8)
+
 ### Szosa, autobus i tyfus
 
 W budżetowym roku 1926/27 powiat wybudował szosę z Brzeźna przez Borowy Młyn do Upiłki, ponad osiem i pół kilometra. Zatrudniono przy niej wielu bezrobotnych. Do Brzeźna dojeżdżał już autobus z Chojnic. [37](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_013_213_07_HD_009_207601)
@@ -283,6 +319,8 @@ W budżetowym roku 1926/27 powiat wybudował szosę z Brzeźna przez Borowy M�
 W 1927 roku w Brzeźnie pojawił się tyfus brzuszny. Prędko wygasł. Szkołę zamknięto na miesiąc, a granicę z Niemcami na trzy. [37](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_013_213_07_HD_009_207601)
 
 Reporter, który przyjechał tu wiosną 1927 roku, zastał księdza Alojzego Rapiora w dawnej karczmie. Spod tynku wychodził stary napis: „Schankwirtschaft”, czyli wyszynk. [43](https://archive.org/details/kpbc.umk.pl.publikacja27092_185653)
+
+Granicę wolno było przekraczać na drodze z Piaszczyny (po niemiecku Reinwasser) do Brzeźna. Zapisano ją jako przejście numer 31 w umowie, którą oba państwa podpisały w Poznaniu w grudniu 1925 roku. Umowa weszła w życie 1 stycznia 1928 roku. Numer 32 miały [Konarzyny](https://adamzorib.github.io/konarzyny/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1)
 
 ### Trzy krowy
 
@@ -472,6 +510,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 VII 1894** — Nauczyciel z Brzeźna pokazuje kolegom lekcję rachunków. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_155_247400/page/n4)
 
+**II 1896** — Gazeta radzi H. N., jak dostać się do marynarki. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQH4TVGPBVTR55QDP4RPDWHQPL3P7DFJ?issuepage=6)
+
 **X 1896** — Wściekły kot gryzie ludzi. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_245_257808/page/n4)
 
 **6 II 1897** — Ogłoszenie: książeczka o tym, jak pozbyć się długów. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_031_264003/page/n3)
@@ -485,6 +525,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1902** — Wyrok za dół zostawiony przy drodze. [87](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0)
 
 **7 I 1903** — Josef Klonczinski ratuje robotnika z jeziora. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185)
+
+**24 V 1904** — Bójka na zabawie. Giną dwie osoby. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TAU4UIV2P22HWHX2YBIFQRKGXZHWYTG4?issuepage=5)
+
+**XII 1905** — Berlińska gazeta twierdzi, że Brzezińscy nosili kiedyś niemieckie nazwiska. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNJY5QDVS6PWU6KLCN2NQWNCAZVU53QM?issuepage=10)
 
 **XI 1906** — Gazeta podaje, że garncarz Wiener zdał egzamin na dezynfektora. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
 
@@ -504,7 +548,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1918** — Wiec dwóch parafii. [53](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
+**VI 1919** — Gazety opisują granicę. Dwie mylą zachód ze wschodem. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BHHWLSHLJMKCY67GAPPD2BMX5OVCQ2W?issuepage=1)
+
 **IX 1920** — Wójt Kiedrowski pisze do starosty. [55](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-32.pdf)
+
+**XI 1920** — Myszkowie w Kilonii dostają nazwisko Mischke. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BXJFVKAGJWXQVK5K44UO2CC2FFHYMMO?issuepage=10)
 
 **1927** — Tyfus. Granica zamknięta na trzy miesiące. [37](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_013_213_07_HD_009_207601)
 
@@ -1024,6 +1072,48 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Die Presse”, Toruń, nr 194, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_194_165321/page/n1) · DE  
    Wiadomość o skamieniałym koralu z Gliśna — Odczyt ze skanu · XII 2026
+
+100. [Berliner Abendpost, 27 VIII 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IBGRDMLALNIJUH5MRZUMNQY5IIIGEY2L?issuepage=6) · DE  
+   S. 6: odpowiedź redakcji dla H. M. z Brzeźna. — Odczyt ze skanu · XII 2026
+
+101. [Berliner Abendpost, 19 II 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQH4TVGPBVTR55QDP4RPDWHQPL3P7DFJ?issuepage=6) · DE  
+   S. 6: odpowiedź redakcji dla H. N. z Brzeźna. — Odczyt ze skanu · XII 2026
+
+102. [Königsberger Hartungsche Zeitung, 27 V 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TAU4UIV2P22HWHX2YBIFQRKGXZHWYTG4?issuepage=5) · DE  
+   S. 5: bójka na zabawie w Brzeźnie. — Odczyt ze skanu · XII 2026
+
+103. [Königsberger Hartungsche Zeitung, 22 X 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ACL2QZLCHFHDQTS3TAPKW5PYX6HAAOAE?issuepage=3) · DE  
+   S. 3: wyrok sądu w Chojnicach. — Odczyt ze skanu · XII 2026
+
+104. [Tägliche Rundschau, 12 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DNJY5QDVS6PWU6KLCN2NQWNCAZVU53QM?issuepage=10) · DE  
+   S. 9–10: lista nazwisk, które gazeta uważa za spolszczone. — Odczyt ze skanu · XII 2026
+
+105. [Deutsche Tageszeitung, 26 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SGESCBNHRJZ463V36RH2PGVT4GFTGVVG?issuepage=7) · DE  
+   S. 7: dwadzieścia spalonych zagród w Brzeźnie. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Kölnische Zeitung, 26 IX 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4KPPI3EM74QQUZEAZ7T53XIX3KWMTPQP?issuepage=6) · DE  
+   S. 6: osiemnaście spalonych zagród w Brzeźnie. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Deutsche Tageszeitung, 26 VI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7W7ZCZ7UFGITDQIRW52L2PF2RB3KVE74?issuepage=3) · DE  
+   S. 3: przebieg nowej granicy według mapy dołączonej do traktatu. — Odczyt ze skanu · XII 2026
+
+108. [Anzeiger vom Oberland, 26 VI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BHHWLSHLJMKCY67GAPPD2BMX5OVCQ2W?issuepage=1) · DE  
+   S. 1: ten sam opis z błędem: „na wschód” od Brzeźna. — Odczyt ze skanu · XII 2026
+
+109. [Laupheimer Verkündiger, 28 VI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKX3MTW5ZGKCJ3D3G7VZIWDTGE4HN6Q6?issuepage=8) · DE  
+   S. 8: ten sam błąd. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Deutscher Reichsanzeiger, 13 XII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BXJFVKAGJWXQVK5K44UO2CC2FFHYMMO?issuepage=10) · DE  
+   S. 10: dwaj Myszkowie z Kilonii dostają nazwisko Mischke. — Odczyt ze skanu · XII 2026
+
+111. [Deutscher Reichsanzeiger, 5 I 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLKHVJIXH7YGXRG43PON4ASMMTOQFASU?issuepage=10) · DE  
+   S. 10: Roman Myszke z Gelsenkirchen dostaje nazwisko Mischke. — Odczyt ze skanu · XII 2026
+
+112. [Deutscher Reichsanzeiger, 26 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8) · DE  
+   S. 8: Franz Stanislawski dostaje nazwisko Stuke. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Deutscher Reichsanzeiger, 11 I 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1) · DE  
+   S. 1: spis dróg celnych między Niemcami a Polską, umowa z 2 grudnia 1925 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
