@@ -206,6 +206,10 @@ W 1902 roku listonosz Felix Cipkowski dostał 25 marek nagrody. Uratował dwo
 
 W listopadzie 1906 roku gazeta podała, kto zdał w Gdańsku państwowy egzamin na dezynfektora. Taki człowiek odkażał mieszkania po chorobach zakaźnych. Na liście jest garncarz Rud. Wiener z Brzeźna Szlacheckiego. Są też chałupnik Herman Bork i nocny stróż Ignatz Wisla, ale przy nich stoi samo „Briesen”. Tak nazywano również Brzeźno koło Człuchowa i miasto Wąbrzeźno, więc nie wiemy, czy i oni byli stąd. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
 
+### Koral z Gliśna
+
+W sierpniu 1910 roku nauczyciel Schlumm znalazł w pobliskim Gliśnie skamieniały koral. Ważył około czterech kilogramów. Miał pojechać do Berlina, do państwowego instytutu geologicznego. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_194_165321/page/n1) Czy tam trafił, nie wiemy.
+
 ### Tysiąc sześćdziesięciu ośmiu czy czterdziestu trzech?
 
 Na początku lat dziewięćdziesiątych XIX wieku Stefan Ramułt policzył w Brzeźnie 1068 Kaszubów, 350 Niemców i 18 Żydów. [19](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1910 roku spis podał inaczej: język polski 953 osoby, niemiecki 364, a kaszubski tylko 43. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ludzie byli najpewniej w większości ci sami. Ale Ramułt liczył Kaszubów, a urzędnicy pytali o język.
@@ -485,6 +489,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1906** — Gazeta podaje, że garncarz Wiener zdał egzamin na dezynfektora. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592484/page/n1)
 
 **1908** — Odnowienie kościoła. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
+
+**VIII 1910** — Nauczyciel Schlumm znajduje w Gliśnie skamieniały koral. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_194_165321/page/n1)
 
 **1 XII 1910** — 1361 mieszkańców, 163 domy. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
@@ -1015,6 +1021,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [„Der Gesellige”, Grudziądz, nr 26, 1 II 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_026_260125/page/n6) · DE  
    Ogłoszenie Johanna Falka: wiatrak na rozbiórkę — Odczyt ze skanu · XII 2026
+
+99. [„Die Presse”, Toruń, nr 194, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_194_165321/page/n1) · DE  
+   Wiadomość o skamieniałym koralu z Gliśna — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
