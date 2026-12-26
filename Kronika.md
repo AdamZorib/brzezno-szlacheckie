@@ -340,6 +340,24 @@ W listopadzie 1920 roku Johann i Bernhard Myszka z Kilonii dostali zgodę na
 
 W kwietniu 1921 roku operator dźwigu Franz Stanislawski, urodzony w Brzeźnie, został Stukem. Mieszkał w Leteln koło Minden. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8) Dlaczego ci ludzie zmienili nazwiska, ogłoszenia nie mówią. Wiemy tylko, że od listopada 1919 roku było na to w Prusach osobne rozporządzenie. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQTDYCYE5AXDSNS5NGS726HYS7ALOS4C?issuepage=8)
 
+### Mowa w Brusach
+
+6 sierpnia 1924 roku prezydent Stanisław Wojciechowski był w Brusach. Do Brzeźna nie dojechał. Pojechał więc do niego Lew-Kiedrowski z Brzeźna, najpewniej wójt, i wygłosił mowę. Mówił w imieniu Gochów, czyli Kaszubów mieszkających najdalej na zachód. Powiedział, że brakuje tam wszelkich połączeń i że są prawie odcięci od reszty kraju. [127](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1)
+
+![Przemówienie Lew-Kiedrowskiego](assets/u_prezydent1924_115.webp)
+
+Gazeta z Chojnic wydrukowała całą mowę do prezydenta. [127](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1)
+
+### Kolej tylko na papierze
+
+Wiosną 1925 roku gazeta z Chojnic pisała, że kolej do Brzeźna jest pewna. Zostało tylko ustalić, którędy pojedzie. Pierwszy plan prowadził ją z Chojnic przez Borowy Młyn. W kwietniu gazeta wydrukowała list z Zapcenia. Autor prosił w imieniu okolicy o inną trasę, z Brus. Pisał, że nie ma tam nawet szosy, a po złych zbiorach brakuje zboża. Budowa dałaby ludziom zarobek do żniw. [128](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_084_266078/page/n0)
+
+9 października 1925 roku komitet w Warszawie zgodził się na obie linie. Odłożył je jednak o kilka lat. [129](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1925_238/page/n4) W grudniu 1945 roku kolei nadal nie było. [49](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-115273_263860) Sąsiedni Borowy Młyn [nie ma jej do dziś](https://adamzorib.github.io/borowy-mlyn/#prosby1925).
+
+![Dwa projekty kolei](assets/u_kolej1925_115.webp)
+
+Wiadomość z października 1925 roku. Komitet uchwalił obie linie, ale przeniósł je „do III. okresu budowy”. [129](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1925_238/page/n4)
+
 ### Szosa, autobus i tyfus
 
 W budżetowym roku 1926/27 powiat wybudował szosę z Brzeźna przez Borowy Młyn do Upiłki, ponad osiem i pół kilometra. Zatrudniono przy niej wielu bezrobotnych. Do Brzeźna dojeżdżał już autobus z Chojnic. [37](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_013_213_07_HD_009_207601)
@@ -349,6 +367,12 @@ W 1927 roku w Brzeźnie pojawił się tyfus brzuszny. Prędko wygasł. Szkoł
 Reporter, który przyjechał tu wiosną 1927 roku, zastał księdza Alojzego Rapiora w dawnej karczmie. Spod tynku wychodził stary napis: „Schankwirtschaft”, czyli wyszynk. [43](https://archive.org/details/kpbc.umk.pl.publikacja27092_185653)
 
 Granicę wolno było przekraczać na drodze z Piaszczyny (po niemiecku Reinwasser) do Brzeźna. Zapisano ją jako przejście numer 31 w umowie, którą oba państwa podpisały w Poznaniu w grudniu 1925 roku. Umowa weszła w życie 1 stycznia 1928 roku. Numer 32 miały [Konarzyny](https://adamzorib.github.io/konarzyny/). [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1)
+
+### Litera D i litera P
+
+W czerwcu 1930 roku pocztowy autobus prowadził Kos z Brzeźna, stary Kaszuba. Wiózł dziennikarza z Bydgoszczy szosą z Chojnic. Szosa biegła tuż przy granicy i w rowach stały kamienie graniczne. Po niemieckiej stronie miały literę D, a po polskiej P. [133](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
+
+Kos żartował, że P to panowie, a D to dziady. Dziennikarz też zażartował: w takim razie P to pieniądze, a D to po niemiecku „Dreck”, czyli błoto. Kos odpowiedział: „Pieniąchów to ani my ani oni nie mają”. [133](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
 
 ### Trzy krowy
 
@@ -388,6 +412,12 @@ Strażą graniczną w Brzeźnie dowodził od 1933 roku Czesław Chludziński. 
 
 Miesiąc później strażnicy urządzili zabawę i przedstawienie. Zysk oddali na dożywianie biednych dzieci. [56](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/czeslaw-chludzinski)
 
+### Zezwolenie na podróż do Brzeźna
+
+Latem 1939 roku budowano drogę z Brzeźna przez [Łąkie](https://adamzorib.github.io/lakie/) do Borzyszków. Codziennie pracowało przy niej 75 ludzi. Planowano też osuszyć łąkę w Brzeźnie. [131](https://archive.org/details/kpbc.umk.pl.publikacja39175_186351/page/n8) Roboty w Brzeźnie obejrzał wojewoda pomorski. [132](https://archive.org/details/kpbc.umk.pl.publikacja39175_186351/page/n7)
+
+W sierpniu gazeta opisała nowe przepisy wojewody dla pasa przy granicy. Wyjaśniła je na przykładzie. Kto chciał pojechać z Chełmży do Brzeźna, musiał najpierw dostać zezwolenie starosty. Na miejscu miał 24 godziny, żeby zgłosić się w gminie. Kto przyjechał tylko na chwilę, zgłaszał się u sołtysa. Od 1 września zezwolenie miało być potrzebne także na przebywanie nocą poza wsią. [130](https://archive.org/details/kpbc.umk.pl.publikacja39185_186361/page/n3)
+
 ## 1939–1945 · Pięciu ludzi przy drodze
 
 Dwa tygodnie przed wojną przez wieś przeszła defilada. Znamy nazwiska pięciu osób, które ją przyjmowały. [57](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/rudolf-gruszka)
@@ -395,6 +425,10 @@ Dwa tygodnie przed wojną przez wieś przeszła defilada. Znamy nazwiska pięciu
 ### Święto Żołnierza
 
 15 sierpnia 1939 roku po mszy ruszył pluton Obrony Narodowej, sami miejscowi rezerwiści. Przy drodze stali: wójt Lew-Kiedrowski, proboszcz Ksawery Gabrych, kierownik szkoły Franciszek Hinz, komendant policji Leon Cherek i aspirant straży granicznej Afeltowicz. [57](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/rudolf-gruszka)
+
+### Uciekinierzy zza granicy
+
+W tych samych dniach przyszli do wsi uciekinierzy z Niemiec. 18 sierpnia gazeta podała, że granicę przeszło 17 polskich rodzin z powiatu bytowskiego, razem 76 osób. Według gazety Niemcy chcieli ich wysiedlić, a polskim rodzinom odbierali dzieci. Niemiecka straż graniczna do nich strzelała. Zamieszkali w Brzeźnie, Borzyszkowach, Prądzonie i [Borowym Młynie](https://adamzorib.github.io/borowy-mlyn/#uciekinierzy1939). [134](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12) Ilu z nich było w samym Brzeźnie, nie wiemy.
 
 ### Cypel opuszczony
 
@@ -596,7 +630,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1920** — Myszkowie w Kilonii dostają nazwisko Mischke. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BXJFVKAGJWXQVK5K44UO2CC2FFHYMMO?issuepage=10)
 
+**6 VIII 1924** — Lew-Kiedrowski przemawia do prezydenta w Brusach. [127](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1)
+
+**9 X 1925** — Komitet w Warszawie zgadza się na dwie linie kolei do Brzeźna, ale je odkłada. [129](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1925_238/page/n4)
+
 **1927** — Tyfus. Granica zamknięta na trzy miesiące. [37](https://archive.org/details/kpbc.umk.pl.Czasopisma_POPC_013_213_07_HD_009_207601)
+
+**VI 1930** — Kos z Brzeźna wozi ludzi pocztowym autobusem wzdłuż granicy. [133](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
 
 **VII 1931** — Gazeta o trzech krowach bez kupca. [47](https://polona.pl/preview/16a10293-e39c-47d2-bced-312a7c2e9b24)
 
@@ -611,6 +651,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 IV 1938** — Siedem strzałów pod Łąkiem. [56](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/czeslaw-chludzinski)
 
 **15 VIII 1939** — Defilada w Święto Żołnierza. [57](http://strazgranicznabrzezno.cba.pl/index.php/komisariat-sg-brzezno/rudolf-gruszka)
+
+**18 VIII 1939** — Gazeta pisze o 17 polskich rodzinach, które uciekły z Niemiec. [134](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12)
 
 **1 IX 1939** — Niemiecki pułk odcina cypel. [61](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-18-2025.pdf)
 
@@ -717,6 +759,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Tadeusz Lerchenfeld** — baron z Żychc, z jego pomysłu powstała aleja lip
 
 **Czesław Chludziński** — komendant straży granicznej w Brzeźnie, zamordowany w Charkowie w 1940 roku
+
+**Kos** — prowadził pocztowy autobus, 1930 rok
 
 **Ksawery Gabrych** — proboszcz, zginął w Dachau
 
@@ -1205,6 +1249,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Der Gesellige, Grudziądz, nr 267 z 14 XI 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_267_260959/page/n1) · DE  
    Zapowiedź: 20 grudnia jarmark w Brzeźnie Szlacheckim zamiast tego, który się nie odbył. — Odczyt ze skanu · XII 2026
+
+127. [Dziennik Pomorski, 10 VIII 1924](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1) · PL  
+   S. 2: mowy na przyjęciu prezydenta w Brusach 6 sierpnia. Mówi Lew-Kiedrowski z Brzeźna. — Odczyt ze skanu · XII 2026
+
+128. [Dziennik Pomorski, 10 IV 1925](https://archive.org/details/kpbc.umk.pl.KM_01052_1925_084_266078/page/n0) · PL  
+   S. 1: list z Zapcenia o tym, którędy ma iść kolej do Brzeźna. — Odczyt ze skanu · XII 2026
+
+129. [Głos Pomorski, 14 X 1925](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1925_238/page/n4) · PL  
+   S. 5: komitet w Warszawie za dwiema liniami kolei: Brzeźno–Brusy i Brzeźno–Chojnice. — Odczyt ze skanu · XII 2026
+
+130. [Dziennik Bydgoski, 13 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39185_186361/page/n3) · PL  
+   S. 4: „Nowe przepisy graniczne”, rozporządzenie wojewody z przykładem podróży do Brzeźna. — Odczyt ze skanu · XII 2026
+
+131. [Dziennik Bydgoski, 2 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39175_186351/page/n8) · PL  
+   S. 9: roboty publiczne w powiecie chojnickim, w tym droga Brzeźno, Łąkie, Borzyszkowy i osuszanie łąk. — Odczyt ze skanu · XII 2026
+
+132. [Dziennik Bydgoski, 2 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39175_186351/page/n7) · PL  
+   S. 8: wojewoda ogląda roboty drogowe w Brzeźnie. — Odczyt ze skanu · XII 2026
+
+133. [Dziennik Bydgoski, 13 VI 1930](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3) · PL  
+   S. 4: Kos z Brzeźna prowadzi autobus i tłumaczy litery na kamieniach granicznych. — Odczyt ze skanu · XII 2026
+
+134. [Dziennik Bydgoski, 18 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12) · PL  
+   S. 13: z Niemiec uciekło 17 polskich rodzin, 76 osób. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
