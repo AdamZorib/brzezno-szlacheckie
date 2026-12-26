@@ -180,6 +180,20 @@ W listopadzie 1906 roku gazeta podała, kto zdał w Gdańsku państwowy egzam
 
 Na początku lat dziewięćdziesiątych XIX wieku Stefan Ramułt policzył w Brzeźnie 1068 Kaszubów, 350 Niemców i 18 Żydów. [19](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) W 1910 roku spis podał inaczej: język polski 953 osoby, niemiecki 364, a kaszubski tylko 43. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Ludzie byli najpewniej w większości ci sami. Ale Ramułt liczył Kaszubów, a urzędnicy pytali o język.
 
+### Pieniądze na szosę
+
+W sierpniu 1911 roku władze prowincji przyznały powiatowi 80 262 marki na szosę do Brzeźna. Miała biec od miejsca Wüsthof przez Altbraa, dziś najpewniej Starą Brdę, i przez Schneidemühl. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) Tak samo nazywała się po niemiecku Piła, ale tu chodzi o inne, małe miejsce po drodze. Gdzie leżało, nie wiemy. Kiedy ją skończono, nie wiemy.
+
+### Bale i słoma
+
+W czwartek 21 września 1911 roku o wpół do dziesiątej rano w Brzeźnie zaczęło się palić. Większość domów była z bali i miała słomiane dachy. Wiatr wiał w złą stronę. W krótkim czasie paliło się około dwudziestu zagród. Spłonął prawie cały koniec wsi od strony Miastka. Skąd wziął się ogień, tego dnia jeszcze nie wiedziano. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_225_166381/page/n4)
+
+![„Fast das ganze Ende nach Rummelsburg zu ist abgebrannt”](assets/u_brzpozar1911.webp)
+
+Po polsku: spłonął prawie cały koniec od strony Miastka. Adl. Briesen to dawna nazwa wsi. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_225_166381/page/n4)
+
+Rok wcześniej naliczono w Brzeźnie 163 domy. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Czyje zagrody spłonęły i jak je odbudowano, gazeta nie napisała.
+
 ### Złota droga
 
 W 1914 roku językoznawca Friedrich Lorentz wydał baśń zapisaną w Brzeźnie po kaszubsku. Opowiedział ją siedemnastoletni uczeń seminarium nauczycielskiego w Tucholi. [31](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
@@ -435,6 +449,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1908** — Odnowienie kościoła. [36](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS068412_1936_001)
 
 **1 XII 1910** — 1361 mieszkańców, 163 domy. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+
+**VIII 1911** — Prowincja daje pieniądze na szosę do Brzeźna. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1)
+
+**21 IX 1911** — Płonie około dwudziestu zagród. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_225_166381/page/n4)
 
 **1914** — Lorentz wydaje baśń z Brzeźna. [31](https://polona.pl/preview/d653b8be-ed88-44d1-995d-7a714f7b0d9c)
 
@@ -938,6 +956,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 224 wpisy z miejscem Adlig Briesen, Kreis Schlochau, 178 różnych nazwisk z imieniem, 49 ze słowem „tot”. Także z przekręconą nazwą, na przykład Adlig Priesen. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+92. [„Die Presse”, Toruń, nr 200, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_200_166298/page/n1) · DE  
+   Posiedzenie wydziału prowincji: pieniądze na szosę do Brzeźna — Odczyt ze skanu · XII 2026
+
+93. [„Die Presse”, Toruń, nr 225, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_225_166381/page/n4) · DE  
+   Wiadomość z Człuchowa z 21 września: wielki pożar w Brzeźnie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
