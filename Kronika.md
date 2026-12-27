@@ -322,7 +322,7 @@ W 1919 roku Kiedrowski stanął na zebraniu, które prowadził niemiecki [land
 
 ### Na zachód czy na wschód?
 
-W ostatnich dniach czerwca 1919 roku niemieckie gazety opisały nową granicę. Wzięły ją z mapy dołączonej do traktatu pokojowego. Linia miała dojść „na zachód” od Brzeźna, więc wieś była po polskiej stronie. Polsce miały też przypaść [Kiełpin](https://adamzorib.github.io/kielpin/) i Konarzyny. Pietrzykowo, Trzyniec, Nowa Wieś i [Sąpolno](https://adamzorib.github.io/sapolno/) zostawały w Niemczech. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7W7ZCZ7UFGITDQIRW52L2PF2RB3KVE74?issuepage=3)
+W ostatnich dniach czerwca 1919 roku niemieckie gazety opisały nową granicę. Wzięły ją z mapy dołączonej do traktatu pokojowego. Linia miała dojść „na zachód” od Brzeźna, więc wieś była po polskiej stronie. Polsce miały też przypaść Kiełpin koło Konarzyn i same Konarzyny. Pietrzykowo, Trzyniec, Nowa Wieś i [Sąpolno](https://adamzorib.github.io/sapolno/) zostawały w Niemczech. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7W7ZCZ7UFGITDQIRW52L2PF2RB3KVE74?issuepage=3)
 
 Dwie gazety z południa Niemiec wydrukowały jednak „na wschód” od Brzeźna. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BHHWLSHLJMKCY67GAPPD2BMX5OVCQ2W?issuepage=1) [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKX3MTW5ZGKCJ3D3G7VZIWDTGE4HN6Q6?issuepage=8) Według nich wieś zostałaby w Niemczech. To najpewniej zwykła pomyłka w druku. W kilku innych gazetach, które sprawdziliśmy, jest „na zachód”.
 
@@ -346,7 +346,7 @@ W kwietniu 1921 roku operator dźwigu Franz Stanislawski, urodzony w Brzeźni
 
 ### Mowa w Brusach
 
-6 sierpnia 1924 roku prezydent Stanisław Wojciechowski był w Brusach. Do Brzeźna nie dojechał. Pojechał więc do niego Lew-Kiedrowski z Brzeźna, najpewniej wójt, i wygłosił mowę. Mówił w imieniu Gochów, czyli Kaszubów mieszkających najdalej na zachód. Powiedział, że brakuje tam wszelkich połączeń i że są prawie odcięci od reszty kraju. [127](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1)
+6 sierpnia 1924 roku prezydent Stanisław Wojciechowski był w Brusach. Do Brzeźna nie dojechał. Pojechał więc do niego Lew-Kiedrowski z Brzeźna, najpewniej wójt, i wygłosił mowę. Mówił w imieniu Gochów, czyli Kaszubów mieszkających najdalej na zachód. Powiedział, że brakuje tam wszelkich połączeń i że są prawie odcięci od reszty kraju. [127](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1) Tego samego dnia prosił prezydenta o pomoc [ksiądz z Konarzyn](https://adamzorib.github.io/konarzyny/#prezydent1924).
 
 ![Przemówienie Lew-Kiedrowskiego](assets/u_prezydent1924_115.webp)
 
