@@ -160,6 +160,10 @@ W lipcu 1890 roku gazeta z Grudziądza opisała niezwykłą rozprawę. Wszysc
 
 23 czerwca przy obieraniu kartofli pobił się z innym więźniem. Tamten dostał nożem w szyję. Brzczinski mówił, że to on został napadnięty. Trzymał nóż i chciał tylko zdjąć okulary. Świadkowie zeznali, że ranny lubił się bić. Sąd uniewinnił Brzczinskiego. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_176_232219/page/n4) Człowiek o takim samym imieniu i nazwisku dostał cztery lata później piętnaście marek z fundacji. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_070_246757/page/n1) Czy to ten sam, nie wiemy.
 
+### Na buraki do Saksonii
+
+Wiosną część ludzi wyjeżdżała na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Po polsku mówiono, że jadą „na saksy”. Według książki z 1890 roku z Brzeźna jeździły 93 osoby na 1293 mieszkańców, czyli co czternasta. [135](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### Piętnaście marek
 
 22 marca 1894 roku, w rocznicę urodzin zmarłego cesarza Wilhelma I, rozdano pieniądze z trzech fundacji. Dostali je głównie dawni żołnierze. Na liście jest Mathias von Bastian-Brzczinski z Brzeźna Szlacheckiego. Dostał piętnaście marek. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_070_246757/page/n1) Czy i on był żołnierzem, gazeta nie napisała.
@@ -1269,6 +1273,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Dziennik Bydgoski, 18 VIII 1939](https://archive.org/details/kpbc.umk.pl.publikacja39188_186364/page/n12) · PL  
    S. 13: z Niemiec uciekło 17 polskich rodzin, 76 osób. — Odczyt ze skanu · XII 2026
+
+135. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Briesen adlig, 1293 mieszkańców, 93 wyjeżdżających, 7,1 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
