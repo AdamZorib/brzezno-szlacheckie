@@ -128,6 +128,10 @@ Całe stada świń. Skarga z Brzeźna w druku sejmowym. [12](https://www.digit
 
 Gospodarze chcieli, żeby za szkody płacił właściciel domu. Komisja sejmowa odmówiła jednogłośnie. Uznała, że swoboda osiedlania się to najważniejsze prawo ludzi bez majątku. [12](https://www.digitale-sammlungen.de/de/view/bsb10517989?page=551) Co mówiło tych 112 rodzin, nie wiemy. Mamy tylko skargę jednej strony.
 
+### Nie prowadźcie bydła na jarmark
+
+Na początku września 1869 roku w powiecie szerzyła się pryszczyca, bardzo zaraźliwa choroba krów, owiec i świń. Gazeta wymieniła dziesięć miejscowości, a Brzeźno na pierwszym miejscu. Były wśród nich też Prądzona, Borzyszkowy, Kiedrowice, Osusznica, [Borowy Młyn](https://adamzorib.github.io/borowy-mlyn/), [Pieniężnica](https://adamzorib.github.io/pienieznica/) i [Biały Bór](https://adamzorib.github.io/bialy-bor/). W Brzeźnie miał być akurat jarmark. Władze w Kwidzynie nie zgodziły się go odwołać. Urząd landrata ostrzegał więc, żeby nie przyprowadzać na niego bydła. [136](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603988/page/n1) Ilu ludzi posłuchało, nie wiemy.
+
 ### Kto umiał czytać i pisać
 
 W 1871 roku spis zapytał, kto umie czytać i pisać. Liczono ludzi od dziesięciu lat wzwyż. Umiało 181 osób. Nie umiało 612. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
@@ -136,7 +140,7 @@ W 1887 roku szkoła miała trzy klasy i trzech nauczycieli. Uczyły się w n
 
 ### Do innego powiatu
 
-Na początku 1876 roku mieszkańcy znów napisali do Berlina. Prosili, żeby [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/), Brzeźno i Łąkie przenieść z powiatu człuchowskiego do miasteckiego albo bytowskiego. Komisja sejmowa zaproponowała, żeby przekazać prośbę rządowi do wiadomości. [14](https://www.digitale-sammlungen.de/de/view/bsb11327885?page=1251) W 1910 roku wieś nadal należała do Człuchowa. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+Na początku 1876 roku mieszkańcy znów napisali do Berlina. Prosili, żeby [Pietrzykowo](https://adamzorib.github.io/pietrzykowo/), Brzeźno i Łąkie przenieść z powiatu człuchowskiego do miasteckiego albo bytowskiego. Komisja sejmowa zaproponowała, żeby przekazać prośbę rządowi do wiadomości. [14](https://www.digitale-sammlungen.de/de/view/bsb11327885?page=1251) Kilka tygodni wcześniej gazeta z Gdańska podała, że sejmik w Człuchowie zgodził się oddać część powiatu Pomorzu. Czy było w niej Brzeźno, nie napisała. [137](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659941/page/n1) Pisze o tym [kronika Białego Boru](https://adamzorib.github.io/bialy-bor/#powiat1875). W 1910 roku wieś nadal należała do Człuchowa. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
 ### Kilka sztuk za mało
 
@@ -579,6 +583,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 XII 1843** — Carl Gollnick zostaje nauczycielem na stałe. [121](https://archive.org/details/bub_gb_ScoDAAAAcAAJ/page/n119/mode/1up)
 
 **1860** — Skarga do sejmu w Berlinie. [12](https://www.digitale-sammlungen.de/de/view/bsb10517989?page=551)
+
+**IX 1869** — Pryszczyca. Urząd ostrzega, żeby nie prowadzić bydła na jarmark. [136](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603988/page/n1)
 
 **1 XII 1871** — Spis: 181 osób umie czytać i pisać, 612 nie umie. [13](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
@@ -1276,6 +1282,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Briesen adlig, 1293 mieszkańców, 93 wyjeżdżających, 7,1 procent. — Odczyt ze skanu · XII 2026
+
+136. [„Danziger Zeitung”, nr 5649, 8 IX 1869, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603988/page/n1) · DE  
+   Wiadomość z Człuchowa z 7 września: „Maul- und Klauenseuche”, dziesięć miejscowości i jarmark w Brzeźnie. — Odczyt ze skanu · XII 2026
+
+137. [„Danziger Zeitung”, nr 9507, 30 XII 1875, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659941/page/n1) · DE  
+   Uchwała sejmiku powiatu człuchowskiego o oddaniu części powiatu Pomorzu i głosy przeciw. W druku jest „im Reichtage”, najpewniej zamiast „im Kreistage”, w sejmiku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
