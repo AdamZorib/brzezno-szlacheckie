@@ -16,7 +16,9 @@ Ksiądz Paul Panske ogłosił go w 1934 roku. Wsi o podobnej nazwie było wi�
 
 11 maja 1374 roku wielki mistrz Winrich von Kniprode dał 84 [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) „zcur Bryse” dwóm ludziom. Byli to Jacosch, sędzia ziemski, i Jacob Rutke. Granicę mierzono od strony [Łąkiego](https://adamzorib.github.io/lakie/). [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Mieli za to służyć w pancerzu i pomagać przy zamkach. Czynsz był niski, bo rola była licha. Wystarczył korzec owsa z każdej zajętej włóki, do tego funt wosku i drobna moneta. Na małym jeziorze Gwiazda mogli łowić ryby „do swojego stołu”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-100)
+
+Mieli za to służyć w pancerzu i pomagać przy zamkach. Czynsz był niski, bo rola była licha. Wystarczył korzec owsa z każdej zajętej włóki, do tego funt wosku i drobna moneta. Na jeziorze „cleynen Gwesdin”, najpewniej małym jeziorze Gwiazda, mogli łowić ryby „do swojego stołu”. Wolno im było postawić młyn na Brdzie. Dostali też łąki nad rzeką, także te, które dopiero zostaną oczyszczone. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Był jeszcze jeden obowiązek. Kiedy [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) z [Człuchowa](https://adamzorib.github.io/czluchow/) przyjeżdżał nad Brdę na polowanie, należało mu się siano. Tyle, ile potrzebowały jego konie. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -1291,4 +1293,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku, a pisownię staropolskich umów lekko unowocześniono. Umowy z XVII i XVIII wieku znamy z druku Konstantego Kościńskiego z 1905 roku. Część gazet czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O ludziach straży granicznej wiemy głównie z prac Andrzeja Szutowicza.
+**O opracowaniu** · Wydanie pierwsze, 25 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku, a pisownię staropolskich umów lekko unowocześniono. Umowy z XVII i XVIII wieku znamy z druku Konstantego Kościńskiego z 1905 roku. Część gazet czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O ludziach straży granicznej wiemy głównie z prac Andrzeja Szutowicza.**Jak zacytować** · A. Birosz, Kronika Brzeźna Szlacheckiego, w: Ziemia Czarne, https://adamzorib.github.io/brzezno-szlacheckie/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
