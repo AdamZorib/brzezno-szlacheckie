@@ -204,7 +204,7 @@ Miała piętnaście rozdziałów, a ogłoszenie wymienia wszystkie. „Jak zdob
 
 ### Potrzebny jest lekarz
 
-W 1891 roku przeniósł się tu z Berlina lekarz Polenz. [20](https://www.digitale-sammlungen.de/de/view/bsb11460744?page=1110) Trzy lata później już nie żył. [34](https://www.digitale-sammlungen.de/de/view/bsb11463941?page=454) W sierpniu 1897 roku „Pielgrzym” napisał, że w Brzeźnie „potrzebny jest lekarz”. Najbliżsi byli w Bytowie i Miastku, trzy [mile](https://adamzorib.github.io/czarne/slownik.html#mila) drogi. Najlepszy byłby Polak, bo „okolica jest czysto polska”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
+W 1891 roku przeniósł się tu z Berlina lekarz Polenz. [20](https://www.digitale-sammlungen.de/de/view/bsb11460744?page=1110) Trzy lata później już nie żył. [34](https://www.digitale-sammlungen.de/de/view/bsb11463941?page=454) W marcu 1894 roku ktoś z Prus Zachodnich szukał na to miejsce Polaka, przez „Dziennik Poznański”. Zapewniał, że niemiecki lekarz się przy nim nie utrzyma. Pisał, że okolica jest zamieszkana tylko przez „drobną szlachtę kaszubską”. [142](https://polona.pl/preview/d31f3e91-30ed-4a63-a346-361a2dac7e66) W sierpniu 1897 roku „Pielgrzym” napisał, że w Brzeźnie „potrzebny jest lekarz”. Najbliżsi byli w Bytowie i Miastku, trzy [mile](https://adamzorib.github.io/czarne/slownik.html#mila) drogi. Najlepszy byłby Polak, bo „okolica jest czysto polska”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
 
 ![„Potrzebny jest lekarz”](assets/lekarz-1897.webp)
 
@@ -213,6 +213,12 @@ Ogłoszenie w „Pielgrzymie”. [22](https://polona.pl/preview/08b8a99b-a9a1-4
 Przyjechał doktor Ignatz Michalski. Na początku 1899 roku dostał zgodę na prowadzenie domowej apteki. [24](https://www.digitale-sammlungen.de/de/view/bsb12028964?page=48) Jeszcze w tym samym roku wyjechał do Lubeki. [23](https://www.digitale-sammlungen.de/de/view/bsb12019643?page=983)
 
 W marcu 1903 roku gazeta w Toruniu opisała chorą kobietę z Brzeźna. Jej mąż wierzył, że wszedł w nią diabeł. Zaprowadził ją w nocy pod krzyż przy drodze i bił wierzbową witką. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_062_164185/page/n4/mode/1up) Gazeta się z tego śmiała. Czy ktoś wezwał do niej lekarza, nie napisała.
+
+### „I tu jeszcze żyjemy”
+
+22 maja 1898 roku Polacy z powiatu zebrali się na wiecu w sąsiedniej Lipnicy. Zbliżały się wybory do parlamentu Niemiec. Protokół pisał Jan Kiedrowski młodszy z Brzeźna. Ławnikami, czyli pomocnikami przewodniczącego, byli Jan Spiczak Brzeziński z Brzeźna i Augustyn Ginter z [Łąkiego](https://adamzorib.github.io/lakie/#wiec1898). Wybrano też nowy komitet wyborczy. Wszedł do niego Kiedrowski. [138](https://polona.pl/preview/1b0ea33d-41d8-48bc-ae1a-1e8b865ce642)
+
+Uczestnicy wiedzieli, że polskich wyborców jest w okręgu mniej. Chcieli, żeby ich głosy pokazały, „że i tu jeszcze żyjemy”. Dzień wyborów, 16 czerwca, im nie pasował. Kończyła się wtedy oktawa Bożego Ciała i ludzie siedzieli w kościele od rana do nieszporów. [138](https://polona.pl/preview/1b0ea33d-41d8-48bc-ae1a-1e8b865ce642)
 
 ### W drodze z jarmarku
 
@@ -233,6 +239,20 @@ Johann Falk kupił gospodarstwo w osadzie Briesener Mühle koło Brzeźna. To n
 ![„Einen Holländer”](assets/u_holender1900.webp)
 
 Po polsku: holendra, czyli wiatrak. Johann Falk sprzedaje go na rozbiórkę. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_026_260125/page/n6)
+
+### Siedemdziesięciu nowych
+
+W 1900 roku parafia Borzyszkowy i okolica miały katolickie towarzystwo ludowe. Na 12 sierpnia zwołano zebranie w Borzyszkowach, w lokalu Kosowskiego. „Pielgrzym” podał wtedy, że odtąd zebrania będą na przemian w Brzeźnie i w Borzyszkowach. Najwięcej ludzi zapisywało się „z tej części parafii”, najpewniej z Brzeźna i okolicy. Na poprzednim zebraniu przybyło około siedemdziesięciu nowych członków. [139](https://polona.pl/preview/9d92f581-9998-4ef2-b063-aa21a2e380e9)
+
+### Listonosz tłumaczy książki
+
+W maju 1901 roku gazeta z Poznania opisała rewizję w Borzyszkowach, u organisty Zimnego. Szukano druków, które podburzają ludzi. Ze składu zabrano „Elementarz polski”, „Śpiewnik polski”, „Kalendarz św. Rodziny” i srebrne orzełki z napisem „Boże zbaw Polskę”. Z mieszkania zabrano różne polskie książki. [143](https://polona.pl/preview/21638b49-45f9-43e5-afec-17c62f8bf17d)
+
+Tłumaczem był listonosz „z Brzozia”, czyli najpewniej z Brzeźna. Nie umiał od razu wszystkiego przetłumaczyć. Wzięto więc więcej książek, żeby obejrzał je tłumacz sądowy. Trwało to prawie cztery godziny. Poza listonoszem byli tam sędzia i sekretarz sądu z Człuchowa, żandarm oraz wójt „z Brzozia” ze swoim sługą. [143](https://polona.pl/preview/21638b49-45f9-43e5-afec-17c62f8bf17d) Czy organista odzyskał książki, nie wiemy.
+
+### Własny wikary
+
+Kościół w Brzeźnie należał wtedy do parafii Borzyszkowy. Do proboszcza było dziesięć kilometrów, a wiernych przybyło do 1300. Poprosili o księdza na miejscu. Pod koniec listopada 1901 roku gazeta z Grudziądza podała, że wikarym w Brzeźnie będzie ksiądz Jan Firyn ze Zblewa. Miał przyjechać w grudniu, zaraz po odpuście świętego Mikołaja w Zblewie. Duchowny z kurii, doktor Lüdtke, kupił już do kościoła wieczną lampę i puszkę na komunię. [140](https://polona.pl/preview/85e3eb6e-3cd6-4d71-95ec-2d44fa8d488a) W druku z 1902 roku ksiądz Firyn jest zapisany w Brzeźnie. [141](https://polona.pl/preview/ee1e5700-0ccb-4710-a77a-d7a21a37c584)
 
 ### Dół po kamieniu
 
@@ -600,7 +620,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 VIII 1897** — „Potrzebny jest lekarz”. [22](https://polona.pl/preview/08b8a99b-a9a1-4d8d-8263-e148f1deabd0)
 
+**22 V 1898** — Ludzie z Brzeźna prowadzą polski wiec w Lipnicy. [138](https://polona.pl/preview/1b0ea33d-41d8-48bc-ae1a-1e8b865ce642)
+
 **4 X 1898** — Leśny strzela do gospodarza wracającego z jarmarku. [25](https://archive.org/details/jbc.bj.uj.edu.pl.0108_NDIGCZAS036476_100918154/page/n0/mode/1up)
+
+**VIII 1900** — Towarzystwo ludowe ma się zbierać także w Brzeźnie. [139](https://polona.pl/preview/9d92f581-9998-4ef2-b063-aa21a2e380e9)
+
+**V 1901** — Gazeta opisuje rewizję u organisty w Borzyszkowach. [143](https://polona.pl/preview/21638b49-45f9-43e5-afec-17c62f8bf17d)
+
+**XI 1901** — Brzeźno dostaje własnego wikarego. [140](https://polona.pl/preview/85e3eb6e-3cd6-4d71-95ec-2d44fa8d488a)
 
 **I 1902** — Wyrok za dół zostawiony przy drodze. [87](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77528985/page/n0)
 
@@ -1290,6 +1318,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [„Danziger Zeitung”, nr 9507, 30 XII 1875, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659941/page/n1) · DE  
    Uchwała sejmiku powiatu człuchowskiego o oddaniu części powiatu Pomorzu i głosy przeciw. W druku jest „im Reichtage”, najpewniej zamiast „im Kreistage”, w sejmiku. — Odczyt ze skanu · XII 2026
+
+138. [„Pielgrzym”, Pelplin, 26 V 1898](https://polona.pl/preview/1b0ea33d-41d8-48bc-ae1a-1e8b865ce642) · PL  
+   S. 2, „Wiec wyborczy w Lipienicach” z 22 maja: przewodniczący, ławnicy i nowy polski komitet wyborczy powiatu człuchowskiego. — Odczyt ze skanu · I 2027
+
+139. [„Pielgrzym”, Pelplin, 11 VIII 1900](https://polona.pl/preview/9d92f581-9998-4ef2-b063-aa21a2e380e9) · PL  
+   S. 3: katolickie towarzystwo ludowe parafii Borzyszkowy ma się zbierać na przemian w Brzeźnie i w Borzyszkowach; ogłoszenie o zebraniu 12 sierpnia. — Odczyt ze skanu · I 2027
+
+140. [„Gazeta Grudziądzka”, 30 XI 1901](https://polona.pl/preview/85e3eb6e-3cd6-4d71-95ec-2d44fa8d488a) · PL  
+   S. 2, „Chełmińska dyecezya”: w Brzeźnie ustanowiono osobnego wikarego, księdza Jana Firyna ze Zblewa. — Odczyt ze skanu · I 2027
+
+141. [„Roczniki Towarzystwa Naukowego w Toruniu”, IX, 1902](https://polona.pl/preview/ee1e5700-0ccb-4710-a77a-d7a21a37c584) · PL  
+   S. 186, spis członków: ksiądz Firyn, adres Brzeźno. — Odczyt ze skanu · I 2027
+
+142. [„Dziennik Poznański”, 25 III 1894](https://polona.pl/preview/d31f3e91-30ed-4a63-a346-361a2dac7e66) · PL  
+   Obraz 5, „Z Prus Zachodnich”: list o miejscu dla polskiego lekarza w Brzeźnie. — Odczyt ze skanu · I 2027
+
+143. [„Dziennik Poznański”, 23 V 1901](https://polona.pl/preview/21638b49-45f9-43e5-afec-17c62f8bf17d) · PL  
+   S. 3, „Rewizya sądowa”: u organisty Zimnego w Borzyszkowach, z listonoszem i wójtem „z Brzozia”. — Odczyt ze skanu · I 2027
 
 ## O opracowaniu
 
